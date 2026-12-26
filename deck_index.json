@@ -1,0 +1,3391 @@
+[
+ {
+  "track": "AP",
+  "session": 1,
+  "title": "Welcome to AP Psych: Perspectives & the Exam",
+  "unit": "Foundational Practices: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.1",
+  "type": "lesson",
+  "file": "AP/slides/AP-S001-welcome-to-ap-psych-perspectives-and-the-exam.pptx",
+  "week_label": "Week of Aug 24, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Define psychology as the scientific study of behavior and mental processes and explain why it is a science",
+   "Distinguish the major psychological perspectives and apply each one to an everyday scenario",
+   "Describe the format and scoring of the AP Psychology exam (MCQ, AAQ, EBQ) and the four science practices",
+   "Use a predict-then-eliminate strategy on a concept-application multiple-choice question"
+  ],
+  "ap_focus": "Concept Application (Practice 1) drives about 65% of AP MCQs: students must apply a concept or perspective to a NEW scenario, not recite a definition. Today builds that habit and shows how the May 14, 2027 exam is structured.",
+  "lecture_min": 30
+ },
+ {
+  "track": "AP",
+  "session": 2,
+  "title": "Research Methods I: The Experiment",
+  "unit": "Foundational Practices: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.2 (scientific method and experiments)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S002-research-methods-i-the-experiment.pptx",
+  "week_label": "Week of Aug 24, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Write a falsifiable hypothesis and operational definitions for the variables in it",
+   "Identify the independent, dependent, and confounding variables in an experiment",
+   "Explain why random assignment allows a cause-and-effect conclusion",
+   "Explain how placebos and double-blind procedures reduce bias"
+  ],
+  "ap_focus": "Research Methods is about 25% of AP MCQs and AAQ parts A and B. High-yield today: IV vs. DV, operational definitions, random assignment (not random sampling) as what allows cause-and-effect, confounds, placebo, and single- vs. double-blind designs.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 3,
+  "title": "Research Methods II: Non-Experimental Methods & Ethics",
+  "unit": "Foundational Practices: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.2 (non-experimental methods, sampling, ethics)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S003-research-methods-ii-non-experimental-methods-and-e.pptx",
+  "week_label": "Week of Aug 24, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Compare correlational studies, case studies, naturalistic observation, surveys, and meta-analyses",
+   "Explain why correlational findings cannot establish causation (third variables, directionality)",
+   "Evaluate a study's generalizability based on its sampling method and sample",
+   "Apply APA ethical guidelines (IRB, informed consent/assent, harm, confidentiality, deception and debriefing)"
+  ],
+  "ap_focus": "Correlation does not equal causation, choosing the right method for a question, generalizability from the sample, and APA ethical guidelines are AAQ parts A, D, and E nearly every year and appear throughout the MCQ section.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 4,
+  "title": "Data Interpretation: Statistics That Matter",
+  "unit": "Foundational Practices: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.3",
+  "type": "lesson",
+  "file": "AP/slides/AP-S004-data-interpretation-statistics-that-matter.pptx",
+  "week_label": "Week of Aug 31, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Calculate and choose the best measure of central tendency for a data set, including skewed data",
+   "Interpret standard deviation, the normal curve, and percentiles",
+   "Interpret the direction and strength of a correlation coefficient and scatterplot",
+   "Explain what statistical significance and effect size do and do not tell us"
+  ],
+  "ap_focus": "Data Interpretation is about 10% of MCQs and AAQ part C (interpret a statistic). High-yield: mean vs. median with outliers, skew direction, standard deviation and the normal curve, percentiles, correlation coefficients and scatterplots, and statistical significance vs. effect size.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 5,
+  "title": "Argumentation: CER, the AAQ & the EBQ",
+  "unit": "Foundational Practices: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S005-argumentation-cer-the-aaq-and-the-ebq.pptx",
+  "week_label": "Week of Aug 31, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Write a defensible claim and support it with specific evidence and reasoning (CER)",
+   "Distinguish causal from correlational language when using research as evidence",
+   "Describe the parts and point structure of the Article Analysis Question (AAQ)",
+   "Describe the structure of the Evidence-Based Question (EBQ) and draft a mini-EBQ paragraph"
+  ],
+  "ap_focus": "Argumentation (Practice 4) is scored only on the FRQs: AAQ part F and the entire EBQ. Students lose most points by restating sources, using causal language for correlational evidence, or not linking evidence to a named psychological concept.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 6,
+  "title": "Foundations Quiz + First Mini-AAQ",
+  "unit": "Foundational Practices: The Science of Psychology",
+  "amsco": "AMSCO Topics 0.1-0.4",
+  "type": "assessment",
+  "file": "AP/slides/AP-S006-foundations-quiz-first-mini-aaq.pptx",
+  "week_label": "Week of Sep 7, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Demonstrate mastery of perspectives, research methods, statistics, and argumentation on AP-style MCQs",
+   "Write a complete, timed Article Analysis Question response (parts A-F)",
+   "Self-score an AAQ using the official-style rubric and set one improvement goal"
+  ],
+  "ap_focus": "The quiz mirrors the exam's science-practice mix: mostly concept application, then research methods and data interpretation. The mini-AAQ is the first full rehearsal of FRQ 1 under timed conditions.",
+  "lecture_min": 5
+ },
+ {
+  "track": "AP",
+  "session": 7,
+  "title": "Heredity, Environment & Behavior Genetics",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.1",
+  "type": "lesson",
+  "file": "AP/slides/AP-S007-heredity-environment-and-behavior-genetics.pptx",
+  "week_label": "Week of Sep 7, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Explain how heredity and environment interact to shape behavior and mental processes",
+   "Describe how twin, adoption, and family studies help researchers separate genetic and environmental influences",
+   "Interpret a heritability estimate correctly (a population statistic, not an individual one)",
+   "Explain how evolutionary psychology accounts for behavior through natural selection"
+  ],
+  "ap_focus": "High-yield: WHY twin and adoption studies separate genes from environment, and what heritability does (and does not) mean. Expect these in research-method MCQs and AAQ generalizability parts.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 8,
+  "title": "The Nervous System: Divisions & Reflexes",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.2",
+  "type": "lesson",
+  "file": "AP/slides/AP-S008-the-nervous-system-divisions-and-reflexes.pptx",
+  "week_label": "Week of Sep 7, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Distinguish the central and peripheral nervous systems and their main parts",
+   "Differentiate the somatic and autonomic nervous systems with examples",
+   "Predict whether the sympathetic or parasympathetic division is dominant in a scenario",
+   "Explain how a spinal reflex arc works without input from the brain"
+  ],
+  "ap_focus": "High-yield: classifying a scenario as CNS vs. PNS, somatic vs. autonomic, and especially sympathetic vs. parasympathetic. The exam gives a short story (a near-miss car crash, a relaxing meal) and asks which division is active.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 9,
+  "title": "The Neuron & the Action Potential",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.3 (part 1)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S009-the-neuron-and-the-action-potential.pptx",
+  "week_label": "Week of Sep 14, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Identify the parts of a neuron and the direction a signal travels",
+   "Describe resting potential, threshold, depolarization, repolarization, and the refractory period",
+   "Apply the all-or-nothing principle to explain how neurons signal stimulus intensity",
+   "Explain the roles of myelin and glial cells, and the effects of multiple sclerosis"
+  ],
+  "ap_focus": "High-yield: the path of a signal through a neuron (dendrite -> soma -> axon -> terminal), the all-or-nothing principle, threshold, depolarization, refractory period, and myelin. MCQs often ask how stimulus intensity is coded (firing rate, not bigger spikes).",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 10,
+  "title": "The Synapse, Neurotransmitters & Hormones",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.3 (part 2)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S010-the-synapse-neurotransmitters-and-hormones.pptx",
+  "week_label": "Week of Sep 14, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Describe how neurotransmitters cross the synapse and are removed through reuptake",
+   "Distinguish excitatory from inhibitory neurotransmitters",
+   "Match major neurotransmitters to their functions and to associated disorders",
+   "Compare the nervous and endocrine systems and identify key hormones and their effects"
+  ],
+  "ap_focus": "High-yield: matching a neurotransmitter to a behavior or disorder (dopamine/Parkinson's, acetylcholine/Alzheimer's and muscle movement, GABA/anxiety, glutamate/excitatory, serotonin/mood, endorphins/pain) and reuptake. Hormones (adrenaline, leptin, ghrelin, melatonin, oxytocin) are newly emphasized in the 2024 CED.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 11,
+  "title": "Agonists, Antagonists & Psychoactive Drugs",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.3 (part 3)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S011-agonists-antagonists-and-psychoactive-drugs.pptx",
+  "week_label": "Week of Sep 21, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Distinguish agonists, antagonists, and reuptake inhibitors by their action at the synapse",
+   "Classify common psychoactive drugs as stimulants, depressants, hallucinogens, or opioids",
+   "Explain tolerance, withdrawal, and addiction using neural mechanisms",
+   "Evaluate a drug study for operational definitions and ethical safeguards"
+  ],
+  "ap_focus": "High-yield: deciding whether a drug is an agonist, antagonist, or reuptake inhibitor from a description of what it does at the synapse, and classifying drugs (stimulants, depressants, hallucinogens, opioids) plus tolerance, withdrawal, and addiction.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 12,
+  "title": "The Brainstem, Cerebellum & Limbic System",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.4 (part 1)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S012-the-brainstem-cerebellum-and-limbic-system.pptx",
+  "week_label": "Week of Sep 21, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Locate the brainstem, cerebellum, and limbic structures and describe the function of each",
+   "Predict the behavioral effect of damage to a specific older-brain structure",
+   "Explain how the hypothalamus links the nervous and endocrine systems",
+   "Interpret a lesion or case study as evidence for a structure's function"
+  ],
+  "ap_focus": "High-yield: matching a behavior or injury to a structure: medulla (heartbeat, breathing), reticular activating system (arousal), cerebellum (balance, coordination, procedural memory), thalamus (sensory relay), hypothalamus (hunger, thirst, temperature, pituitary control), hippocampus (new explicit memories), amygdala (fear, aggression).",
+  "lecture_min": 25
+ },
+ {
+  "track": "AP",
+  "session": 13,
+  "title": "The Cerebral Cortex: Lobes & Language",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.4 (part 2)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S013-the-cerebral-cortex-lobes-and-language.pptx",
+  "week_label": "Week of Sep 21, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Identify the four lobes of the cerebral cortex and the primary function of each",
+   "Distinguish the motor cortex from the somatosensory cortex and apply contralateral control",
+   "Explain the role of the prefrontal cortex and association areas using the case of Phineas Gage",
+   "Differentiate Broca's aphasia from Wernicke's aphasia in a scenario"
+  ],
+  "ap_focus": "High-yield: lobe functions, motor vs. somatosensory cortex, contralateral control, the prefrontal cortex (executive function, judgment), and Broca's vs. Wernicke's aphasia. Expect injury scenarios asking which lobe or area is damaged.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 14,
+  "title": "Split Brains, Plasticity & Research Tools",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.4 (part 3)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S014-split-brains-plasticity-and-research-tools.pptx",
+  "week_label": "Week of Sep 28, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Predict a split-brain patient's verbal and manual responses to stimuli in each visual field",
+   "Explain hemispheric specialization without overstating 'left-brained/right-brained' myths",
+   "Describe neuroplasticity and why it is greater early in life",
+   "Choose the best research tool (EEG, fMRI, lesioning, case study) for a given research question"
+  ],
+  "ap_focus": "High-yield: predicting what a split-brain patient can say or do when an image is shown to one visual field; neuroplasticity (especially in children); and choosing the right research tool (EEG = timing of electrical activity, fMRI = where activity happens, lesion/case study = what an area is necessary for). Research-tool questions merge Unit 1 with Research Methods.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 15,
+  "title": "Consciousness, Circadian Rhythm & Sleep Stages",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.5 (part 1)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S015-consciousness-circadian-rhythm-and-sleep-stages.pptx",
+  "week_label": "Week of Sep 28, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Define consciousness and describe how the circadian rhythm regulates the sleep-wake cycle",
+   "Describe the brain-wave patterns and behaviors of NREM stages 1-3 and REM sleep",
+   "Explain how sleep cycles change across a night and what REM rebound shows",
+   "Interpret a hypnogram or EEG description to identify a sleep stage"
+  ],
+  "ap_focus": "High-yield: identifying a sleep stage from a description or EEG pattern (NREM-1 hypnagogic jerks, NREM-2 sleep spindles, NREM-3 delta waves and sleepwalking, REM vivid dreams and muscle paralysis), how the 90-minute cycle changes across the night, circadian rhythm, and REM rebound.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 16,
+  "title": "Dreams, Sleep Disorders & Intro to Sensation",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topics 1.5–1.6",
+  "type": "lesson",
+  "file": "AP/slides/AP-S016-dreams-sleep-disorders-and-intro-to-sensation.pptx",
+  "week_label": "Week of Oct 5, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Compare activation-synthesis and consolidation theories of dreaming",
+   "Identify sleep disorders from symptom descriptions and the stage of sleep involved",
+   "Compute and interpret descriptive statistics and a correlation from class sleep-diary data",
+   "Define transduction, absolute threshold, difference threshold, and Weber's law and apply them"
+  ],
+  "ap_focus": "High-yield: matching a sleep disorder to its symptoms (insomnia, narcolepsy, sleep apnea, REM sleep behavior disorder, sleepwalking), contrasting activation-synthesis with consolidation theory, and analyzing class data. Then the sensation basics: transduction, absolute vs. difference threshold, Weber's law, and sensory adaptation.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 17,
+  "title": "Vision: From Light to Color",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.6 (part 2)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S017-vision-from-light-to-color.pptx",
+  "week_label": "Week of Oct 5, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Trace the path of light through the eye to the occipital lobe, identifying where transduction occurs",
+   "Compare rods and cones by location, function, and sensitivity",
+   "Use trichromatic and opponent-process theories to explain color-vision deficiency and afterimages",
+   "Explain blind spot, prosopagnosia, and blindsight as evidence about how vision works"
+  ],
+  "ap_focus": "High-yield: the path of light to the retina, rods vs. cones, the fovea and blind spot, and which color theory explains which phenomenon (trichromatic = cones and color-vision deficiency; opponent-process = afterimages). Also tested: prosopagnosia and blindsight as evidence that seeing and knowing are separate.",
+  "lecture_min": 25
+ },
+ {
+  "track": "AP",
+  "session": 18,
+  "title": "Hearing, Chemical Senses, Body Senses & Pain",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.6 (part 3)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S018-hearing-chemical-senses-body-senses-and-pain.pptx",
+  "week_label": "Week of Oct 5, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Trace sound from the outer ear to the auditory cortex and identify where transduction occurs",
+   "Apply place, frequency, and volley theories to pitch, and distinguish conduction from sensorineural hearing loss",
+   "Explain taste, smell, and sensory interaction, including synesthesia",
+   "Distinguish the vestibular sense from kinesthesis and explain pain with gate-control theory"
+  ],
+  "ap_focus": "High-yield: place vs. frequency vs. volley theory of pitch, conduction vs. sensorineural hearing loss, sound localization, smell bypassing the thalamus, sensory interaction (taste + smell = flavor), vestibular sense vs. kinesthesis, and gate-control theory of pain.",
+  "lecture_min": 25
+ },
+ {
+  "track": "AP",
+  "session": 19,
+  "title": "Unit 1 Review: Biological Bases + Full AAQ",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topics 1.1–1.6 (review)",
+  "type": "review",
+  "file": "AP/slides/AP-S019-unit-1-review-biological-bases-full-aaq.pptx",
+  "week_label": "Week of Oct 12, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Retrieve and apply key Unit 1 concepts to novel scenarios",
+   "Identify personal weak spots using a self-scored practice set",
+   "Write a complete 7-point Article Analysis Question response on a biopsychology study",
+   "Score AAQ responses with the College Board-style rubric and revise one part"
+  ],
+  "ap_focus": "Unit 1 is about 15-25% of the AP MCQ section. Highest-yield review targets: sympathetic vs. parasympathetic, all-or-nothing and reuptake, agonist vs. antagonist, neurotransmitter-disorder pairs, brain-region injury scenarios, split brain, research tools, sleep stages, Weber's law, and color/pitch theories. The full AAQ practice rehearses all 7 scoring points with a biological study.",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 20,
+  "title": "Unit 1 Test: Biological Bases of Behavior",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topics 1.1–1.6 (assessment)",
+  "type": "assessment",
+  "file": "AP/slides/AP-S020-unit-1-test-biological-bases-of-behavior.pptx",
+  "week_label": "Week of Oct 12, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Apply Unit 1 concepts to novel scenarios under AP timing conditions",
+   "Analyze a research summary in a complete Article Analysis Question response",
+   "Interpret data and research designs related to biological psychology"
+  ],
+  "ap_focus": "Exam-format practice: 38 four-choice scenario MCQs at AP pace (about 72 seconds each, matching 75 questions in 90 minutes) plus one full AAQ scored on the 7-point rubric. Item mix mirrors the CED practice weights: about 65% concept application, 25% research methods, 10% data interpretation.",
+  "lecture_min": 3
+ },
+ {
+  "track": "AP",
+  "session": 21,
+  "title": "Perception I: Processing, Schemas & Attention",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.1",
+  "type": "lesson",
+  "file": "AP/slides/AP-S021-perception-i-processing-schemas-and-attention.pptx",
+  "week_label": "Week of Oct 19, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Distinguish sensation from perception and bottom-up from top-down processing",
+   "Explain how schemas, perceptual set, context, culture, and expectations shape perception",
+   "Differentiate selective attention, the cocktail party effect, inattentional blindness, and change blindness",
+   "Apply attention research (e.g., the 'invisible gorilla') to real-world settings such as driving"
+  ],
+  "ap_focus": "High-yield: bottom-up vs. top-down processing, perceptual set, and attention failures (inattentional vs. change blindness). The exam gives a short scenario and asks you to name the process, so practice telling look-alike terms apart.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 22,
+  "title": "Perception II: Gestalt, Depth & Constancy",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.1",
+  "type": "lesson",
+  "file": "AP/slides/AP-S022-perception-ii-gestalt-depth-and-constancy.pptx",
+  "week_label": "Week of Oct 19, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Apply Gestalt principles (figure-ground, proximity, similarity, closure) to everyday images",
+   "Distinguish binocular from monocular depth cues and identify each in a picture",
+   "Explain perceptual constancy (size, shape, color/brightness) and apparent movement",
+   "Use constancy and depth cues to explain why visual illusions occur"
+  ],
+  "ap_focus": "High-yield: naming the specific depth cue in a picture or scenario (binocular: retinal disparity, convergence; monocular: relative size, interposition, linear perspective, texture gradient, relative clarity) and the Gestalt principles. The CED names these cues explicitly, so precise labels matter.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 23,
+  "title": "Thinking: Concepts, Problem-Solving & Creativity",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.2",
+  "type": "lesson",
+  "file": "AP/slides/AP-S023-thinking-concepts-problem-solving-and-creativity.pptx",
+  "week_label": "Week of Oct 19, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Explain how concepts, prototypes, and schemas organize thinking, including assimilation and accommodation",
+   "Compare algorithms, heuristics, and insight as problem-solving strategies",
+   "Identify mental set and functional fixedness as obstacles to problem-solving",
+   "Distinguish convergent from divergent thinking and describe executive functions"
+  ],
+  "ap_focus": "High-yield: algorithm vs. heuristic, mental set vs. functional fixedness, prototypes, and assimilation vs. accommodation. MCQs present a person stuck on a problem and ask which obstacle is at work.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 24,
+  "title": "Judgment & Decision-Making: Biases & Framing",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.2",
+  "type": "lesson",
+  "file": "AP/slides/AP-S024-judgment-and-decision-making-biases-and-framing.pptx",
+  "week_label": "Week of Oct 26, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Distinguish the availability and representativeness heuristics in scenarios",
+   "Explain how framing and priming influence decisions",
+   "Identify the gambler's fallacy, sunk-cost fallacy, overconfidence, and confirmation bias",
+   "Design a simple framing experiment with an IV, DV, random assignment, and operational definitions"
+  ],
+  "ap_focus": "High-yield: availability vs. representativeness heuristics, framing, priming, gambler's fallacy, and sunk-cost fallacy. These are among the most frequently tested scenario terms in Unit 2, and framing studies are classic experiment MCQs.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 25,
+  "title": "Introduction to Memory: Systems & Models",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.3",
+  "type": "lesson",
+  "file": "AP/slides/AP-S025-introduction-to-memory-systems-and-models.pptx",
+  "week_label": "Week of Oct 26, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Classify memories as explicit (episodic, semantic) or implicit (procedural), plus prospective memory",
+   "Describe the Atkinson-Shiffrin multi-store model and its flow of information",
+   "Explain Baddeley's working-memory model: central executive, phonological loop, visuospatial sketchpad",
+   "Apply levels-of-processing theory and describe long-term potentiation as memory's biological basis"
+  ],
+  "ap_focus": "High-yield: classifying memories as explicit (episodic, semantic) or implicit (procedural), and knowing the parts of the multi-store and working-memory models. Levels of processing (shallow vs. deep) is a favorite experiment stimulus on the MCQ.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 26,
+  "title": "Encoding: Mnemonics, Spacing & Serial Position",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S026-encoding-mnemonics-spacing-and-serial-position.pptx",
+  "week_label": "Week of Nov 2, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Distinguish automatic and effortful processing",
+   "Apply encoding strategies: chunking, mnemonics, method of loci, categories, and hierarchies",
+   "Explain the spacing effect and why distributed practice beats massed practice",
+   "Interpret a serial position curve, identifying primacy and recency effects and their causes"
+  ],
+  "ap_focus": "High-yield: serial position effect (primacy and recency) graphs, the spacing effect (distributed vs. massed practice), and chunking/mnemonics. Expect a graph-based MCQ on the U-shaped curve, which hits the Data Interpretation skill.",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 27,
+  "title": "Storing Memories: Sensory, Short-Term & Long-Term",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.5",
+  "type": "lesson",
+  "file": "AP/slides/AP-S027-storing-memories-sensory-short-term-and-long-term.pptx",
+  "week_label": "Week of Nov 2, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Describe iconic and echoic sensory memory and explain Sperling's partial-report evidence",
+   "Explain the capacity and duration of short-term memory, citing classic research",
+   "Explain consolidation, including the role of sleep and the hippocampus",
+   "Identify brain structures involved in storing explicit, implicit, and emotional memories"
+  ],
+  "ap_focus": "High-yield: iconic vs. echoic memory (Sperling's partial-report study is a classic research-methods stimulus), STM capacity and duration, and consolidation including the role of sleep. Expect experiment-based MCQs that ask what a result shows about memory stores.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 28,
+  "title": "Storage Failures: Amnesia, H.M. & Alzheimer's",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.5",
+  "type": "lesson",
+  "file": "AP/slides/AP-S028-storage-failures-amnesia-h-m-and-alzheimer-s.pptx",
+  "week_label": "Week of Nov 2, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Distinguish anterograde and retrograde amnesia in scenarios",
+   "Use the case of H.M. to explain separate explicit and implicit memory systems",
+   "Describe Alzheimer's disease and its effects on memory",
+   "Evaluate the strengths and limitations of the case-study method"
+  ],
+  "ap_focus": "High-yield: anterograde vs. retrograde amnesia, and what H.M. shows about separate explicit and implicit systems. Case studies are tested as a research method: know their strengths (rich detail, rare cases) and limits (generalizability, no causation).",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 29,
+  "title": "Retrieving Memories: Cues, Context & Testing",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.6",
+  "type": "lesson",
+  "file": "AP/slides/AP-S029-retrieving-memories-cues-context-and-testing.pptx",
+  "week_label": "Week of Nov 9, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Distinguish recall, recognition, and relearning as measures of retrieval",
+   "Explain how retrieval cues, priming, and encoding specificity aid retrieval",
+   "Differentiate context-dependent, state-dependent, and mood-congruent memory",
+   "Explain the testing effect and metacognition, and design an experiment testing a retrieval cue"
+  ],
+  "ap_focus": "High-yield: recall vs. recognition, context-dependent vs. state-dependent vs. mood-congruent memory, and the testing effect. Designing a context-dependent memory experiment (IV, DV, control, random assignment) is ideal AAQ/research-methods practice.",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 30,
+  "title": "Forgetting: Curves, Encoding Failure & Interference",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.7",
+  "type": "lesson",
+  "file": "AP/slides/AP-S030-forgetting-curves-encoding-failure-and-interferenc.pptx",
+  "week_label": "Week of Nov 9, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Interpret the Ebbinghaus forgetting curve and explain the savings method",
+   "Explain forgetting as encoding failure, storage decay, or retrieval failure (including tip-of-the-tongue)",
+   "Distinguish proactive from retroactive interference in scenarios",
+   "Evaluate the concept of repression and why it is controversial"
+  ],
+  "ap_focus": "High-yield: proactive vs. retroactive interference (one of the most frequently tested distinctions in Unit 2) and the Ebbinghaus forgetting curve, which shows up as a graph in Data Interpretation questions.",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 31,
+  "title": "Constructive Memory: Misinformation & Eyewitnesses",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.7",
+  "type": "lesson",
+  "file": "AP/slides/AP-S031-constructive-memory-misinformation-and-eyewitnesse.pptx",
+  "week_label": "Week of Nov 16, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Explain memory as constructive (reconstructive) rather than a perfect recording",
+   "Describe the misinformation effect using Loftus & Palmer's (1974) experiment",
+   "Distinguish source amnesia, imagination inflation, and false memories",
+   "Evaluate the reliability of eyewitness testimony and the ethics of false-memory research"
+  ],
+  "ap_focus": "High-yield: the misinformation effect (Loftus & Palmer), source amnesia, imagination inflation, and constructive memory. Loftus's studies are classic AAQ material because they combine an experiment, an operational definition, a statistic, and an ethics issue.",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 32,
+  "title": "Intelligence: Theories & History of Testing",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.8",
+  "type": "lesson",
+  "file": "AP/slides/AP-S032-intelligence-theories-and-history-of-testing.pptx",
+  "week_label": "Week of Nov 16, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Explain Spearman's general intelligence (g) and how factor analysis supports it",
+   "Distinguish fluid and crystallized intelligence and how each changes with age",
+   "Describe the development of intelligence testing (Binet, Terman, Wechsler) and calculate a ratio IQ",
+   "Evaluate the historical misuse of intelligence tests and alternative theories such as multiple intelligences"
+  ],
+  "ap_focus": "High-yield: general intelligence (g), fluid vs. crystallized intelligence, and the history behind IQ scores. The CED also expects you to know how intelligence tests have been misused (eugenics), which is commonly tested in ethics and argumentation questions.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 33,
+  "title": "Test Construction: Reliability, Validity & the Normal Curve",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.8",
+  "type": "lesson",
+  "file": "AP/slides/AP-S033-test-construction-reliability-validity-and-the-nor.pptx",
+  "week_label": "Week of Nov 16, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Explain standardization and norms, and why test norms must come from a representative sample",
+   "Distinguish reliability (test-retest, split-half) from validity (content, predictive, construct)",
+   "Apply the normal curve to IQ scores, including percentages within 1, 2, and 3 standard deviations",
+   "Distinguish achievement from aptitude tests and describe intellectual disability and giftedness"
+  ],
+  "ap_focus": "High-yield: reliability vs. validity, standardization and norms, achievement vs. aptitude tests, and using the normal curve (mean 100, SD 15: 68/95/99.7). These are tested both as Unit 2 content and as Research Methods/Data Interpretation skills.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 34,
+  "title": "Intelligence: Environment, Stereotype Threat & Mindset",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.8",
+  "type": "lesson",
+  "file": "AP/slides/AP-S034-intelligence-environment-stereotype-threat-and-min.pptx",
+  "week_label": "Week of Nov 30, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Explain the Flynn effect and evaluate environmental explanations for rising test scores",
+   "Explain why within-group heritability does not explain between-group differences in scores",
+   "Describe stereotype threat and the experiments that demonstrate it",
+   "Distinguish fixed and growth mindsets and evaluate the evidence for mindset interventions"
+  ],
+  "ap_focus": "High-yield: the Flynn effect, stereotype threat, and fixed vs. growth mindset. The CED names all three, and stereotype-threat experiments are ideal AAQ stimuli (IV/DV, random assignment, generalizability, ethics).",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 35,
+  "title": "Unit 2 Review: Cognition + Full EBQ Practice",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Unit 2 Review (Topics 2.1-2.8)",
+  "type": "review",
+  "file": "AP/slides/AP-S035-unit-2-review-cognition-full-ebq-practice.pptx",
+  "week_label": "Week of Nov 30, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Distinguish commonly confused Unit 2 concepts in scenario-based questions",
+   "Apply memory and cognition concepts to new situations under timed conditions",
+   "Write a complete EBQ: claim, two pieces of evidence from different sources, and reasoning linked to an AP concept",
+   "Identify personal weak areas and choose study strategies for the unit test"
+  ],
+  "ap_focus": "Most-tested Unit 2 distinctions: top-down vs. bottom-up, depth cues, availability vs. representativeness, framing, proactive vs. retroactive interference, misinformation effect, serial position, and reliability vs. validity. The full EBQ practice builds the claim-evidence-reasoning skill worth 7 points on the exam.",
+  "lecture_min": 10
+ },
+ {
+  "track": "AP",
+  "session": 36,
+  "title": "Unit 2 Test: Cognition (MCQ + EBQ)",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Unit 2 (Topics 2.1-2.8)",
+  "type": "assessment",
+  "file": "AP/slides/AP-S036-unit-2-test-cognition-mcq-ebq.pptx",
+  "week_label": "Week of Dec 7, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Demonstrate mastery of Unit 2 concepts (perception, thinking, memory, intelligence) on AP-style MCQs",
+   "Interpret research designs and data embedded in cognition questions",
+   "Write an EBQ with a defensible claim, two sourced pieces of evidence, and concept-based reasoning"
+  ],
+  "ap_focus": "Mirrors the AP exam: scenario-based four-choice MCQs (about 1.2 minutes each, as on the real exam) and one Evidence-Based Question scored on the AP 7-point model. Item mix: ~65% concept application, ~25% research methods, ~10% data interpretation.",
+  "lecture_min": 3
+ },
+ {
+  "track": "AP",
+  "session": 37,
+  "title": "Semester Review I: Foundations + Biological Bases",
+  "unit": "Semester 1 Review & Exam: Foundations + Units 1-2",
+  "amsco": "AMSCO Topics 0.1-0.4 and 1.1-1.6",
+  "type": "review",
+  "file": "AP/slides/AP-S037-semester-review-i-foundations-biological-bases.pptx",
+  "week_label": "Week of Dec 7, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Apply research-methods and statistics concepts to new study scenarios",
+   "Identify the brain region, neurotransmitter, or nervous-system division involved in a behavior scenario",
+   "Apply sleep and sensation concepts (sleep stages, thresholds, Weber's law, color theories) to examples",
+   "Write a complete AAQ response about a biological-psychology study"
+  ],
+  "ap_focus": "Unit 1 is 15-25% of the AP MCQ section, and research methods appear in every unit. Highest-yield review targets: random assignment vs. sampling, correlation vs. causation, skew and SD, heritability, sympathetic vs. parasympathetic, agonists vs. antagonists, brain-region scenarios, sleep stages, and Weber's law.",
+  "lecture_min": 12
+ },
+ {
+  "track": "AP",
+  "session": 38,
+  "title": "Semester Review II: Cognition + EBQ Practice",
+  "unit": "Semester 1 Review & Exam: Foundations + Units 1-2",
+  "amsco": "AMSCO Topics 2.1-2.8",
+  "type": "review",
+  "file": "AP/slides/AP-S038-semester-review-ii-cognition-ebq-practice.pptx",
+  "week_label": "Week of Dec 7, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Apply perception and thinking concepts (Gestalt, depth cues, heuristics, framing, mental set) to scenarios",
+   "Distinguish memory systems, encoding strategies, retrieval effects, and types of forgetting in examples",
+   "Explain reliability, validity, and other intelligence-testing concepts",
+   "Write an EBQ response using evidence from two of three sources"
+  ],
+  "ap_focus": "Unit 2 (Cognition) is 15-25% of the AP MCQ section. Highest-yield: top-down vs. bottom-up processing, Gestalt and depth cues, heuristics and biases, memory models, encoding strategies, serial position, interference, misinformation effect, and reliability vs. validity. The EBQ is FRQ 2 (7 points).",
+  "lecture_min": 12
+ },
+ {
+  "track": "AP",
+  "session": 39,
+  "title": "Semester 1 Exam: 40 MCQ + 1 AAQ",
+  "unit": "Semester 1 Review & Exam: Foundations + Units 1-2",
+  "amsco": "AMSCO Topics 0.1-0.4, 1.1-1.6, 2.1-2.8",
+  "type": "assessment",
+  "file": "AP/slides/AP-S039-semester-1-exam-40-mcq-1-aaq.pptx",
+  "week_label": "Week of Dec 14, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Apply Foundations, Unit 1, and Unit 2 concepts to new scenarios under timed conditions",
+   "Analyze research methods, statistics, and ethics in study-based questions",
+   "Write a complete AAQ (parts A-F) about a cognition study in about 25 minutes"
+  ],
+  "ap_focus": "The exam mirrors the AP format at a smaller scale: scenario-based MCQs weighted toward concept application, with research methods and data interpretation embedded, plus one timed AAQ. AP pace is about 72 seconds per MCQ and about 25 minutes for the AAQ.",
+  "lecture_min": 3
+ },
+ {
+  "track": "AP",
+  "session": 40,
+  "title": "Exam Debrief, FRQ Rewrite & Spring Goals",
+  "unit": "Semester 1 Review & Exam: Foundations + Units 1-2",
+  "amsco": "AMSCO Topics 0.1-0.4, 1.1-1.6, 2.1-2.8 (review)",
+  "type": "review",
+  "file": "AP/slides/AP-S040-exam-debrief-frq-rewrite-and-spring-goals.pptx",
+  "week_label": "Week of Dec 14, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Analyze exam errors by type (content gap, misread question, research-methods trap)",
+   "Revise AAQ responses so each part applies a concept to specific study details",
+   "Correct misconceptions about the semester's most-missed concepts",
+   "Set a measurable spring study goal for Units 3-5 and the May 14, 2027 AP exam"
+  ],
+  "ap_focus": "Error analysis targets the concepts most often missed on the AP exam: heritability, agonist vs. antagonist, correlation vs. causation, proactive vs. retroactive interference, reliability vs. validity. The AAQ rewrite trains the move AP readers reward most: tying every answer to specific study details.",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 41,
+  "title": "Welcome Back: Themes & Methods in Development",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.1",
+  "type": "lesson",
+  "file": "AP/slides/AP-S041-welcome-back-themes-and-methods-in-development.pptx",
+  "week_label": "Week of Jan 4, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Set goals for semester 2 and preview how Unit 3 is tested on the AP exam",
+   "Explain the continuity vs. stages, stability vs. change, and nature vs. nurture debates in development",
+   "Compare cross-sectional and longitudinal designs, including cohort effects and attrition",
+   "Select and justify the best developmental design for a given research question"
+  ],
+  "ap_focus": "High-yield: choosing cross-sectional vs. longitudinal designs and naming their weaknesses (cohort effects, attrition). The AP exam also asks students to classify a theory as continuity vs. stages and to apply nature-nurture to developmental scenarios.",
+  "lecture_min": 27
+ },
+ {
+  "track": "AP",
+  "session": 42,
+  "title": "Physical Development I: Prenatal to Infancy",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.2",
+  "type": "lesson",
+  "file": "AP/slides/AP-S042-physical-development-i-prenatal-to-infancy.pptx",
+  "week_label": "Week of Jan 4, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Describe the stages of prenatal development and how teratogens can disrupt them",
+   "Identify newborn reflexes (rooting, sucking, grasping) in scenarios",
+   "Distinguish critical periods from sensitive periods and explain maturation",
+   "Evaluate the generalizability of a teratogen study"
+  ],
+  "ap_focus": "High-yield: teratogens (e.g., alcohol and fetal alcohol syndrome), newborn reflexes (rooting, sucking, grasping), maturation, and critical vs. sensitive periods. Expect scenario MCQs and AAQ generalizability questions built on teratogen studies.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 43,
+  "title": "Physical Development II + Gender & Sexual Orientation",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topics 3.2–3.3",
+  "type": "lesson",
+  "file": "AP/slides/AP-S043-physical-development-ii-gender-and-sexual-orientat.pptx",
+  "week_label": "Week of Jan 4, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Distinguish primary from secondary sex characteristics and explain adolescent brain development",
+   "Describe typical physical changes in adulthood and aging",
+   "Define sex, gender, gender roles, gender identity, and sexual orientation using research-based terms",
+   "Interpret cross-cultural data on gender roles and describe biological and social influences"
+  ],
+  "ap_focus": "High-yield: puberty (primary vs. secondary sex characteristics, menarche/spermarche), the late-maturing prefrontal cortex, aging changes, and the CED distinctions among sex, gender, gender roles, gender identity, and sexual orientation. Questions focus on terms, research findings, and data interpretation.",
+  "lecture_min": 25
+ },
+ {
+  "track": "AP",
+  "session": 44,
+  "title": "Piaget I: Schemas, Sensorimotor & Preoperational",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S044-piaget-i-schemas-sensorimotor-and-preoperational.pptx",
+  "week_label": "Week of Jan 11, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Explain schemas and distinguish assimilation from accommodation in scenarios",
+   "Describe the sensorimotor stage, including object permanence and stranger anxiety",
+   "Describe the preoperational stage, including egocentrism, lack of conservation, and pretend play",
+   "Identify Piaget's stage from a child's behavior and justify the classification"
+  ],
+  "ap_focus": "Top-tier AP content: assimilation vs. accommodation, object permanence, egocentrism, and conservation are tested almost every year as scenario MCQs. Students must identify the stage and the specific concept from a child's behavior.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 45,
+  "title": "Piaget II, Vygotsky, Theory of Mind & Aging",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S045-piaget-ii-vygotsky-theory-of-mind-and-aging.pptx",
+  "week_label": "Week of Jan 11, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Describe the concrete operational and formal operational stages and identify them in scenarios",
+   "Explain Vygotsky's zone of proximal development and scaffolding, and contrast Vygotsky with Piaget",
+   "Explain theory of mind and how false-belief tasks measure it",
+   "Describe how fluid and crystallized intelligence change across adulthood, and distinguish normal aging from dementia"
+  ],
+  "ap_focus": "High-yield: concrete vs. formal operations, Vygotsky's zone of proximal development and scaffolding, theory of mind (false-belief tasks), and fluid vs. crystallized intelligence with aging. AP items often contrast Piaget (child as lone scientist) with Vygotsky (social learning).",
+  "lecture_min": 25
+ },
+ {
+  "track": "AP",
+  "session": 46,
+  "title": "Communication & Language Development",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.5",
+  "type": "lesson",
+  "file": "AP/slides/AP-S046-communication-and-language-development.pptx",
+  "week_label": "Week of Jan 18, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Define and identify phonemes, morphemes, semantics, and syntax/grammar",
+   "Sequence the stages of language development and identify them in child speech",
+   "Explain overgeneralization (overregularization) as evidence that children learn rules",
+   "Evaluate evidence for a critical period for language and the linguistic relativity hypothesis"
+  ],
+  "ap_focus": "High-yield: the building blocks of language (phonemes, morphemes, semantics, syntax/grammar), the developmental sequence (cooing, babbling, one-word, two-word/telegraphic speech), overgeneralization, and the critical/sensitive period for language. Students must code a child's utterance by stage and error type.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 47,
+  "title": "Attachment, Temperament & Parenting Styles",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.6",
+  "type": "lesson",
+  "file": "AP/slides/AP-S047-attachment-temperament-and-parenting-styles.pptx",
+  "week_label": "Week of Jan 18, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Explain Harlow's findings on contact comfort and evaluate the study's ethics",
+   "Identify secure, insecure-avoidant, insecure-anxious, and disorganized attachment from Strange Situation behavior",
+   "Describe temperament and how it interacts with caregiving",
+   "Classify authoritarian, authoritative, and permissive parenting in scenarios and explain correlational outcomes"
+  ],
+  "ap_focus": "Top-tier AP content: Harlow's contact comfort, Ainsworth's Strange Situation and the attachment styles (secure, insecure-avoidant, insecure-anxious, disorganized), temperament, and the three parenting styles (authoritarian, authoritative, permissive). Expect classification scenarios and research-method questions about observation and reliability.",
+  "lecture_min": 23
+ },
+ {
+  "track": "AP",
+  "session": 48,
+  "title": "Erikson, Marcia & Bronfenbrenner",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.6",
+  "type": "lesson",
+  "file": "AP/slides/AP-S048-erikson-marcia-and-bronfenbrenner.pptx",
+  "week_label": "Week of Jan 18, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Match scenarios to Erikson's eight psychosocial stages",
+   "Distinguish Marcia's identity statuses using exploration and commitment",
+   "Classify influences on development using Bronfenbrenner's ecological systems",
+   "Write an EBQ-style argument using evidence from multiple sources"
+  ],
+  "ap_focus": "High-yield: matching a life situation to the correct Erikson crisis, distinguishing Marcia's four identity statuses (diffusion, foreclosure, moratorium, achievement), and placing influences in Bronfenbrenner's systems. Also tested: adolescent egocentrism (imaginary audience, personal fable), emerging adulthood, the social clock, and ACEs. Includes EBQ practice.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 49,
+  "title": "Classical Conditioning I: Pavlov & the Five Parts",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.7",
+  "type": "lesson",
+  "file": "AP/slides/AP-S049-classical-conditioning-i-pavlov-and-the-five-parts.pptx",
+  "week_label": "Week of Jan 25, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Define learning and distinguish associative learning from habituation",
+   "Identify the NS, US, UR, CS, and CR in novel classical conditioning scenarios",
+   "Explain acquisition, extinction, and spontaneous recovery, including the role of timing",
+   "Distinguish stimulus generalization from stimulus discrimination"
+  ],
+  "ap_focus": "The single most-tested learning skill: identifying the NS, US, UR, CS, and CR in a new scenario, plus acquisition, extinction, spontaneous recovery, generalization, and discrimination. The AP exam writes unfamiliar scenarios, so drill identification until it is automatic.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 50,
+  "title": "Classical Conditioning II: Biology, Ethics & Uses",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.7",
+  "type": "lesson",
+  "file": "AP/slides/AP-S050-classical-conditioning-ii-biology-ethics-and-uses.pptx",
+  "week_label": "Week of Jan 25, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Explain taste aversion and biological preparedness and how they challenge early behaviorist assumptions",
+   "Analyze the Little Albert study, identify its five parts, and evaluate it against modern ethical guidelines",
+   "Explain higher-order conditioning and counterconditioning (including exposure therapies)",
+   "Apply classical conditioning to real-world advertising, fears, and health"
+  ],
+  "ap_focus": "High-yield: Garcia's taste aversion and biological preparedness (why one-trial, long-delay learning challenges Pavlov's rules), Watson and Rayner's Little Albert study and why it violates modern ethics, higher-order conditioning, and counterconditioning. AAQ ethics and generalizability practice with a classic study.",
+  "lecture_min": 21
+ },
+ {
+  "track": "AP",
+  "session": 51,
+  "title": "Operant Conditioning I: Reinforcement & Punishment",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.8",
+  "type": "lesson",
+  "file": "AP/slides/AP-S051-operant-conditioning-i-reinforcement-and-punishmen.pptx",
+  "week_label": "Week of Feb 1, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Explain Thorndike's law of effect and Skinner's operant chamber",
+   "Classify consequences as positive/negative reinforcement or positive/negative punishment in scenarios",
+   "Distinguish primary from secondary (conditioned) reinforcers",
+   "Use shaping by successive approximations to train a new behavior"
+  ],
+  "ap_focus": "The #1 confusion on the AP exam: positive vs. negative reinforcement vs. positive vs. negative punishment. Also high-yield: Thorndike's law of effect, Skinner, primary vs. secondary (conditioned) reinforcers, and shaping by successive approximations. Expect several scenario MCQs per exam.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 52,
+  "title": "Operant Conditioning II: Schedules & Limits",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.8",
+  "type": "lesson",
+  "file": "AP/slides/AP-S052-operant-conditioning-ii-schedules-and-limits.pptx",
+  "week_label": "Week of Feb 1, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Distinguish continuous from partial reinforcement and explain the partial-reinforcement extinction effect",
+   "Identify fixed-ratio, variable-ratio, fixed-interval, and variable-interval schedules in scenarios",
+   "Interpret cumulative-response graphs for each schedule",
+   "Explain learned helplessness, instinctive drift, and superstitious behavior as limits or extensions of operant learning"
+  ],
+  "ap_focus": "High-yield: identifying FR, VR, FI, and VI schedules in scenarios, predicting their response patterns, reading cumulative-response graphs (Data Interpretation), and the partial-reinforcement extinction effect. Also tested: learned helplessness, instinctive drift, and superstitious behavior.",
+  "lecture_min": 23
+ },
+ {
+  "track": "AP",
+  "session": 53,
+  "title": "Social, Cognitive & Neurological Factors in Learning",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.9",
+  "type": "lesson",
+  "file": "AP/slides/AP-S053-social-cognitive-and-neurological-factors-in-learn.pptx",
+  "week_label": "Week of Feb 1, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Explain observational learning, modeling, and vicarious reinforcement/punishment",
+   "Analyze Bandura's Bobo doll study: method, variables, ethics, and generalizability",
+   "Explain latent learning and cognitive maps (Tolman) and insight learning (Kohler)",
+   "Evaluate the evidence and debate about mirror neurons and prosocial vs. antisocial modeling"
+  ],
+  "ap_focus": "High-yield: Bandura's Bobo doll study (observational learning, modeling, vicarious reinforcement) is a classic AAQ-style study; Tolman's latent learning and cognitive maps, Kohler's insight learning, and the mirror-neuron debate show the limits of strict behaviorism. Expect scenario MCQs and method/ethics/generalizability questions.",
+  "lecture_min": 23
+ },
+ {
+  "track": "AP",
+  "session": 54,
+  "title": "Unit 3 Review + Full AAQ Practice",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topics 3.1–3.9",
+  "type": "review",
+  "file": "AP/slides/AP-S054-unit-3-review-full-aaq-practice.pptx",
+  "week_label": "Week of Feb 8, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Retrieve and apply the high-yield concepts from Topics 3.1-3.9 to new scenarios",
+   "Complete a full AAQ (all parts) in 25 minutes",
+   "Score peer AAQ responses with the rubric and identify how to earn each point",
+   "Identify personal weak spots for targeted study before the test"
+  ],
+  "ap_focus": "Review targets the most-tested Unit 3 skills: Piaget stage/concept identification, attachment and parenting styles, Erikson and Marcia, the five parts of classical conditioning, the reinforcement/punishment 4-square, reinforcement schedules, and observational learning. A full 7-point AAQ under timed conditions mirrors FRQ 1 on the AP exam.",
+  "lecture_min": 15
+ },
+ {
+  "track": "AP",
+  "session": 55,
+  "title": "Unit 3 Test: Development and Learning",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topics 3.1–3.9",
+  "type": "assessment",
+  "file": "AP/slides/AP-S055-unit-3-test-development-and-learning.pptx",
+  "week_label": "Week of Feb 8, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Apply Unit 3 development and learning concepts to novel scenarios under timed conditions",
+   "Analyze a research study in AAQ format (method, variables, statistics, ethics, generalizability, argumentation)",
+   "Manage time at AP exam pace"
+  ],
+  "ap_focus": "Exam-format assessment: 40 AP-style MCQs (about 1.2 minutes each, matching the AP pace) weighted toward concept application and research methods, plus one AAQ scored on the 7-point AP rubric.",
+  "lecture_min": 5
+ },
+ {
+  "track": "AP",
+  "session": 56,
+  "title": "Attribution Theory & Locus of Control",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.1",
+  "type": "lesson",
+  "file": "AP/slides/AP-S056-attribution-theory-and-locus-of-control.pptx",
+  "week_label": "Week of Feb 15, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Distinguish dispositional (internal) from situational (external) attributions in real-world scenarios",
+   "Identify the fundamental attribution error, actor-observer bias, and self-serving bias and explain why they occur",
+   "Explain internal vs. external locus of control and predict how each relates to behavior",
+   "Describe optimistic vs. pessimistic explanatory style using stable/global/internal dimensions"
+  ],
+  "ap_focus": "High-yield: telling dispositional from situational attributions in a scenario, and spotting the fundamental attribution error, actor-observer bias, and self-serving bias. These are classic concept-application MCQs and frequent EBQ reasoning concepts.",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 57,
+  "title": "Person Perception: Exposure, Prophecies & Comparison",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.1",
+  "type": "lesson",
+  "file": "AP/slides/AP-S057-person-perception-exposure-prophecies-and-comparis.pptx",
+  "week_label": "Week of Feb 15, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Explain the mere-exposure effect and apply it to liking, advertising, and relationships",
+   "Describe how a self-fulfilling prophecy works and evaluate the teacher-expectancy research",
+   "Distinguish upward from downward social comparison and predict their effects on self-esteem",
+   "Explain relative deprivation and connect it to attribution concepts from the previous session"
+  ],
+  "ap_focus": "High-yield: applying the mere-exposure effect, self-fulfilling prophecy, upward vs. downward social comparison, and relative deprivation to scenarios. The Pygmalion study is also a strong AAQ practice case (experiment, operational definitions, ethics of deception).",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 58,
+  "title": "Stereotypes, Prejudice & Biased Beliefs",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.2",
+  "type": "lesson",
+  "file": "AP/slides/AP-S058-stereotypes-prejudice-and-biased-beliefs.pptx",
+  "week_label": "Week of Feb 15, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Distinguish stereotypes, prejudice, and discrimination as the cognitive, affective, and behavioral parts of bias",
+   "Apply in-group bias, out-group homogeneity, and ethnocentrism to scenarios",
+   "Explain how the just-world phenomenon, confirmation bias, and belief perseverance maintain attitudes",
+   "Evaluate implicit attitude measures such as the IAT in terms of reliability and validity"
+  ],
+  "ap_focus": "High-yield: separating stereotype (belief), prejudice (attitude), and discrimination (behavior); applying in-group bias, out-group homogeneity, ethnocentrism, the just-world phenomenon, confirmation bias, and belief perseverance. The Implicit Association Test is a strong research-methods case (reliability and validity).",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 59,
+  "title": "Attitude Change: Dissonance & Persuasion",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.2",
+  "type": "lesson",
+  "file": "AP/slides/AP-S059-attitude-change-dissonance-and-persuasion.pptx",
+  "week_label": "Week of Feb 22, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Explain cognitive dissonance theory and predict how people reduce dissonance",
+   "Analyze Festinger and Carlsmith's study by identifying IV, DV, and the counterintuitive result",
+   "Classify persuasive messages as using the central or peripheral route (ELM)",
+   "Distinguish foot-in-the-door, door-in-the-face, and the halo effect as compliance and impression tactics"
+  ],
+  "ap_focus": "High-yield: cognitive dissonance (Festinger and Carlsmith's $1 vs. $20 study), central vs. peripheral routes of the elaboration likelihood model, and foot-in-the-door vs. door-in-the-face. These appear as scenario MCQs and the dissonance study is a classic AAQ-style experiment.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 60,
+  "title": "Conformity & Obedience: Asch, Milgram, Ethics",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.3",
+  "type": "lesson",
+  "file": "AP/slides/AP-S060-conformity-and-obedience-asch-milgram-ethics.pptx",
+  "week_label": "Week of Feb 22, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Explain social norms and distinguish normative from informational social influence",
+   "Describe Asch's conformity method and the factors that increase or decrease conformity",
+   "Describe Milgram's obedience method, results, and situational variables that changed obedience",
+   "Evaluate the ethics of Milgram's and Zimbardo's studies using APA guidelines"
+  ],
+  "ap_focus": "High-yield: Asch's conformity and Milgram's obedience studies - their methods, the variables that raise or lower compliance, and their ethical problems. These are the most AAQ-ready studies in Unit 4 (ethics: informed consent, deception, debriefing, protection from harm, right to withdraw).",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 61,
+  "title": "Groups, Bystanders & Helping Behavior",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.3",
+  "type": "lesson",
+  "file": "AP/slides/AP-S061-groups-bystanders-and-helping-behavior.pptx",
+  "week_label": "Week of Mar 1, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Distinguish social facilitation from social loafing and predict when each occurs",
+   "Distinguish group polarization from groupthink and identify deindividuation",
+   "Explain the bystander effect and diffusion of responsibility using Darley and Latane's research",
+   "Apply altruism, the reciprocity norm, superordinate goals, and social traps to scenarios"
+  ],
+  "ap_focus": "High-yield: telling apart group polarization vs. groupthink, social facilitation vs. social loafing, deindividuation, and diffusion of responsibility/bystander effect. Darley and Latane's seizure study is a clean experiment for IV/DV and statistic interpretation questions.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 62,
+  "title": "Psychodynamic & Humanistic Personality",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S062-psychodynamic-and-humanistic-personality.pptx",
+  "week_label": "Week of Mar 1, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Describe Freud's model of the unconscious and the roles of the id, ego, and superego",
+   "Identify the eight CED defense mechanisms in scenarios",
+   "Evaluate projective tests (Rorschach, TAT) in terms of reliability and validity",
+   "Explain Rogers's and Maslow's humanistic concepts and contrast them with the psychodynamic view"
+  ],
+  "ap_focus": "High-yield: matching defense mechanisms to scenarios (denial, displacement, projection, rationalization, reaction formation, regression, repression, sublimation), and explaining WHY projective tests have weak reliability and validity. Humanistic terms - unconditional positive regard and self-actualization - are common concept-application items.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 63,
+  "title": "Social-Cognitive & Trait Theories",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.5",
+  "type": "lesson",
+  "file": "AP/slides/AP-S063-social-cognitive-and-trait-theories.pptx",
+  "week_label": "Week of Mar 1, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Explain Bandura's reciprocal determinism and identify its three interacting factors in a scenario",
+   "Distinguish self-efficacy, self-concept, and self-esteem",
+   "Describe the Big Five traits and how factor analysis was used to identify them",
+   "Evaluate personality inventories for reliability and validity and interpret a self-peer correlation"
+  ],
+  "ap_focus": "High-yield: the Big Five (OCEAN) applied to descriptions, reciprocal determinism's three interacting factors, self-efficacy vs. self-esteem, and factor analysis. Personality inventories are a prime setting for reliability/validity and correlation data-interpretation questions.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 64,
+  "title": "Motivation: Theories, Arousal & Hunger",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.6",
+  "type": "lesson",
+  "file": "AP/slides/AP-S064-motivation-theories-arousal-and-hunger.pptx",
+  "week_label": "Week of Mar 8, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Compare instinct, drive-reduction, arousal, and incentive theories of motivation using scenarios",
+   "Interpret the Yerkes-Dodson law for easy vs. difficult tasks",
+   "Distinguish intrinsic from extrinsic motivation and explain self-determination theory and the overjustification effect",
+   "Identify the four types of motivational conflict and the biological signals that regulate hunger"
+  ],
+  "ap_focus": "High-yield: identifying which motivation theory fits a scenario (drive-reduction, arousal, incentive, instinct, self-determination), reading the Yerkes-Dodson curve, intrinsic vs. extrinsic motivation (overjustification), approach-avoidance conflicts, and the hunger signals ghrelin, leptin, and the hypothalamus.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 65,
+  "title": "Theories of Emotion",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.7",
+  "type": "lesson",
+  "file": "AP/slides/AP-S065-theories-of-emotion.pptx",
+  "week_label": "Week of Mar 8, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Describe the physiological, expressive, and cognitive components of emotion",
+   "Compare James-Lange, Cannon-Bard, two-factor, and cognitive appraisal theories by sequence of events",
+   "Analyze the Schachter-Singer and Dutton-Aron studies as evidence for the role of cognitive labeling",
+   "Apply each emotion theory to a single scenario"
+  ],
+  "ap_focus": "High-yield: identifying James-Lange, Cannon-Bard, Schachter-Singer two-factor, and Lazarus's cognitive appraisal from the ORDER of events in a scenario. The Schachter-Singer epinephrine experiment and Dutton-Aron bridge study test research-design reasoning.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 66,
+  "title": "Re-entry Review + Expressing Emotion",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.7 (plus spiral review of 4.1-4.6)",
+  "type": "lesson",
+  "file": "AP/slides/AP-S066-re-entry-review-expressing-emotion.pptx",
+  "week_label": "Week of Mar 22, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Retrieve and apply key Unit 4 concepts from Topics 4.1-4.6 after spring break",
+   "Explain evidence for universal facial expressions and how display rules vary across cultures",
+   "Evaluate the facial-feedback hypothesis, including the replication debate, as a research design case",
+   "Describe broaden-and-build theory and how positive emotions affect thinking and resources"
+  ],
+  "ap_focus": "High-yield: universal facial expressions (Ekman), display rules, the facial-feedback hypothesis, and broaden-and-build theory. The pen-in-teeth study and its replication debate are an ideal research-methods case (operational definitions, replication, generalizability). The re-entry review reactivates 4.1-4.6 after spring break.",
+  "lecture_min": 20
+ },
+ {
+  "track": "AP",
+  "session": 67,
+  "title": "Unit 4 Review + Full EBQ Practice",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topics 4.1-4.7 (unit review)",
+  "type": "review",
+  "file": "AP/slides/AP-S067-unit-4-review-full-ebq-practice.pptx",
+  "week_label": "Week of Mar 22, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Distinguish commonly confused Unit 4 concept pairs in scenario-based questions",
+   "Write a full EBQ: claim, two cited pieces of evidence, and reasoning using two different AP concepts",
+   "Score EBQ responses with the 7-point rubric and revise for specificity",
+   "Identify personal gaps for targeted study before the Unit 4 test"
+  ],
+  "ap_focus": "The EBQ (FRQ 2, 7 points) rewards a defensible claim, two cited pieces of evidence from different sources, and reasoning that applies a DIFFERENT AP Psychology concept to each. Unit 4 concepts (conformity, social loafing, self-efficacy, intrinsic motivation, cognitive dissonance) are natural EBQ reasoning tools. MCQ review targets commonly confused pairs.",
+  "lecture_min": 18
+ },
+ {
+  "track": "AP",
+  "session": 68,
+  "title": "Unit 4 Test: Social Psychology & Personality",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topics 4.1-4.7 (unit assessment)",
+  "type": "assessment",
+  "file": "AP/slides/AP-S068-unit-4-test-social-psychology-and-personality.pptx",
+  "week_label": "Week of Mar 22, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Apply Unit 4 concepts (4.1-4.7) to novel scenarios under timed conditions",
+   "Interpret research designs and data related to social psychology, personality, motivation, and emotion",
+   "Write a complete EBQ with a defensible claim, cited evidence, and reasoning with two different concepts"
+  ],
+  "ap_focus": "Mirrors AP exam conditions: AP-style scenario MCQs at roughly the exam pace (about 1.2 minutes per question (33 items in 40 minutes)) plus a full 7-point EBQ. Results show which Unit 4 concepts and which EBQ parts (evidence specificity, reasoning with distinct concepts) need reteaching before Unit 5.",
+  "lecture_min": 2
+ },
+ {
+  "track": "AP",
+  "session": 69,
+  "title": "Stress, the Body & Health",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.1",
+  "type": "lesson",
+  "file": "AP/slides/AP-S069-stress-the-body-and-health.pptx",
+  "week_label": "Week of Mar 29, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Distinguish eustress from distress and classify stressors (catastrophes, life changes, daily hassles)",
+   "Apply Selye's general adaptation syndrome (alarm, resistance, exhaustion) to scenarios",
+   "Explain how chronic stress affects the immune and cardiovascular systems (psychoneuroimmunology)",
+   "Compare fight-or-flight with tend-and-befriend and explain why ACE research is correlational"
+  ],
+  "ap_focus": "High-yield: identifying the stage of Selye's general adaptation syndrome from a scenario, eustress vs. distress, tend-and-befriend, and how chronic stress suppresses immune function. Stress-and-illness studies are classic AAQ material because most are correlational.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 70,
+  "title": "Coping, Well-Being & Positive Psychology",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topics 5.1-5.2",
+  "type": "lesson",
+  "file": "AP/slides/AP-S070-coping-well-being-and-positive-psychology.pptx",
+  "week_label": "Week of Mar 29, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Classify coping strategies as problem-focused or emotion-focused and judge when each works best",
+   "Explain how perceived control, optimism, and social support influence stress and health",
+   "Define subjective well-being, character strengths and virtues, resilience, and posttraumatic growth",
+   "Design and interpret a gratitude-intervention experiment with a control group"
+  ],
+  "ap_focus": "High-yield: classifying problem-focused vs. emotion-focused coping in scenarios, and positive psychology terms (subjective well-being, gratitude, character strengths, resilience, posttraumatic growth). Gratitude-intervention studies are perfect for experimental-design MCQs (random assignment, control group, DV).",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 71,
+  "title": "Defining & Classifying Psychological Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.3",
+  "type": "lesson",
+  "file": "AP/slides/AP-S071-defining-and-classifying-psychological-disorders.pptx",
+  "week_label": "Week of Apr 5, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Apply the criteria of deviance, distress, and dysfunction to decide whether behavior may indicate a disorder",
+   "Describe the purpose, structure, and limitations of the DSM-5-TR and the ICD",
+   "Explain how diagnostic labels can create stigma and bias how others interpret behavior",
+   "Identify how culture shapes the expression and diagnosis of disorders"
+  ],
+  "ap_focus": "High-yield: applying the criteria for a disorder (deviant, distressful, dysfunctional) to scenarios, the purpose and limits of the DSM-5-TR, and how labels create stigma and bias perception. Rosenhan's study is a frequent research-methods and ethics discussion.",
+  "lecture_min": 27
+ },
+ {
+  "track": "AP",
+  "session": 72,
+  "title": "Explaining Disorders & Neurodevelopmental Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topics 5.3-5.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S072-explaining-disorders-and-neurodevelopmental-disord.pptx",
+  "week_label": "Week of Apr 5, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Explain the diathesis-stress model and the biopsychosocial approach to the causes of disorders",
+   "Apply the biological, psychodynamic, behavioral, cognitive, humanistic, and sociocultural perspectives to one case",
+   "Identify the core features of ADHD and autism spectrum disorder in fictional vignettes",
+   "Evaluate why neurodevelopmental diagnosis rates have changed over time"
+  ],
+  "ap_focus": "High-yield: applying the diathesis-stress model and each psychological perspective to the same case, and the biopsychosocial approach. ADHD and autism spectrum disorder symptom criteria appear as concept-application MCQs.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 73,
+  "title": "Schizophrenia Spectrum, Depressive & Bipolar Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S073-schizophrenia-spectrum-depressive-and-bipolar-diso.pptx",
+  "week_label": "Week of Apr 5, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Distinguish positive and negative symptoms of schizophrenia and identify types of delusions",
+   "Explain the dopamine hypothesis and other biological factors in schizophrenia",
+   "Differentiate major depressive disorder, persistent depressive disorder, and bipolar I and II",
+   "Apply biological and cognitive explanations of depression to scenarios"
+  ],
+  "ap_focus": "High-yield: positive vs. negative symptoms of schizophrenia, types of delusions, the dopamine hypothesis, major depressive vs. persistent depressive disorder, bipolar I vs. II, and cognitive explanations (explanatory style, rumination, learned helplessness). These are among the most frequently tested disorders.",
+  "lecture_min": 26
+ },
+ {
+  "track": "AP",
+  "session": 74,
+  "title": "Anxiety, Obsessive-Compulsive & Trauma Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S074-anxiety-obsessive-compulsive-and-trauma-disorders.pptx",
+  "week_label": "Week of Apr 12, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Differentiate generalized anxiety disorder, panic disorder, specific phobia, agoraphobia, and social anxiety disorder",
+   "Distinguish obsessions from compulsions and explain why OCD has its own DSM-5-TR category",
+   "Describe PTSD symptom clusters and explain why only some trauma survivors develop PTSD",
+   "Apply behavioral, cognitive, and biological explanations to anxiety-related disorders"
+  ],
+  "ap_focus": "High-yield: telling apart generalized anxiety, panic disorder, specific phobia, agoraphobia, and social anxiety; obsessions vs. compulsions; PTSD symptom clusters. Behavioral explanations (classical conditioning of fear, negative reinforcement of avoidance) are frequently tested.",
+  "lecture_min": 23
+ },
+ {
+  "track": "AP",
+  "session": 75,
+  "title": "Dissociative, Eating & Personality Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.4",
+  "type": "lesson",
+  "file": "AP/slides/AP-S075-dissociative-eating-and-personality-disorders.pptx",
+  "week_label": "Week of Apr 12, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Describe dissociative amnesia, dissociative identity disorder, and depersonalization/derealization disorder",
+   "Differentiate anorexia nervosa, bulimia nervosa, and binge-eating disorder",
+   "Identify the three personality disorder clusters and the features of antisocial and borderline personality disorders",
+   "Classify fictional cases across all Topic 5.4 categories using decisive symptoms"
+  ],
+  "ap_focus": "High-yield: dissociative amnesia vs. DID (and why DID is not schizophrenia), anorexia vs. bulimia vs. binge-eating disorder, and the three personality disorder clusters with antisocial and borderline in detail. A cumulative category-classification round prepares students for the heaviest MCQ area of the unit.",
+  "lecture_min": 22
+ },
+ {
+  "track": "AP",
+  "session": 76,
+  "title": "Psychodynamic, Humanistic & Behavioral Therapies",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.5",
+  "type": "lesson",
+  "file": "AP/slides/AP-S076-psychodynamic-humanistic-and-behavioral-therapies.pptx",
+  "week_label": "Week of Apr 19, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Describe psychodynamic techniques (free association, dream analysis, resistance, transference, interpretation)",
+   "Explain client-centered therapy, including active listening, genuineness, empathy, and unconditional positive regard",
+   "Explain how exposure therapies, systematic desensitization, and aversive conditioning use classical conditioning",
+   "Explain how token economies and behavior modification use operant conditioning"
+  ],
+  "ap_focus": "High-yield: matching therapy techniques to their approach. Know free association, dream analysis, resistance, transference, active listening, unconditional positive regard, exposure, systematic desensitization, flooding, aversive conditioning, and token economies, and the learning principle behind each behavioral technique.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 77,
+  "title": "Cognitive Therapies, DBT & Group Approaches",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.5",
+  "type": "lesson",
+  "file": "AP/slides/AP-S077-cognitive-therapies-dbt-and-group-approaches.pptx",
+  "week_label": "Week of Apr 19, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Compare Ellis's rational emotive behavior therapy with Beck's cognitive therapy",
+   "Identify cognitive distortions (catastrophizing, overgeneralization, all-or-nothing, personalization) in scenarios",
+   "Explain the goals and skills of CBT and dialectical behavior therapy (DBT)",
+   "Describe group and family therapy and the roles of the therapeutic alliance and cultural humility"
+  ],
+  "ap_focus": "High-yield: Ellis's REBT (ABC model, irrational 'musts') vs. Beck's cognitive therapy (cognitive distortions), CBT as the combined approach, DBT for emotion dysregulation, and group/family therapy. The therapeutic alliance, cultural humility, and the eclectic approach show up in evaluation questions; this lesson also practices the EBQ.",
+  "lecture_min": 23
+ },
+ {
+  "track": "AP",
+  "session": 78,
+  "title": "Biomedical Therapies & Evaluating Treatment",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.5",
+  "type": "lesson",
+  "file": "AP/slides/AP-S078-biomedical-therapies-and-evaluating-treatment.pptx",
+  "week_label": "Week of Apr 19, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Match antidepressants, antipsychotics, mood stabilizers, anti-anxiety drugs, and stimulants to disorders and mechanisms",
+   "Compare ECT, TMS, and psychosurgery, including uses and risks",
+   "Explain how placebo controls, double-blind procedures, and meta-analysis are used to evaluate treatments",
+   "Select an evidence-based treatment plan for a fictional client and justify it"
+  ],
+  "ap_focus": "High-yield: matching drug classes to disorders and mechanisms (SSRIs and serotonin reuptake, antipsychotics and dopamine blockade, lithium for bipolar, benzodiazepines and GABA), tardive dyskinesia, ECT vs. TMS, and how treatments are evaluated (RCTs, placebo control, double-blind, meta-analysis). Treatment-outcome studies are prime AAQ material.",
+  "lecture_min": 25
+ },
+ {
+  "track": "AP",
+  "session": 79,
+  "title": "Unit 5 Review: Health, Disorders & Treatment",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topics 5.1-5.5 (review)",
+  "type": "review",
+  "file": "AP/slides/AP-S079-unit-5-review-health-disorders-and-treatment.pptx",
+  "week_label": "Week of Apr 26, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Apply Unit 5 concepts (GAS, coping, diathesis-stress, disorder categories, therapies) to scenario-based MCQs",
+   "Distinguish commonly confused pairs (e.g., schizophrenia vs. DID, bipolar I vs. II, REBT vs. Beck, ECT vs. TMS)",
+   "Complete a full AAQ (parts A-F) under timed conditions",
+   "Score an AAQ with the 7-point rubric and revise one weak response"
+  ],
+  "ap_focus": "Unit 5 is 15-25% of the AP MCQ section, and 5.4-5.5 are the highest-volume concept-application topics. Today drills disorder-to-symptom and therapy-to-technique matching and gives students a full, timed, 7-point Article Analysis Question with peer scoring.",
+  "lecture_min": 17
+ },
+ {
+  "track": "AP",
+  "session": 80,
+  "title": "Unit 5 Test: Mental and Physical Health",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topics 5.1-5.5 (assessment)",
+  "type": "assessment",
+  "file": "AP/slides/AP-S080-unit-5-test-mental-and-physical-health.pptx",
+  "week_label": "Week of Apr 26, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Demonstrate mastery of Unit 5 concepts on scenario-based MCQs at AP pacing",
+   "Analyze a research summary in a 7-point AAQ",
+   "Identify personal strengths and gaps across Unit 5 to guide AP exam review"
+  ],
+  "ap_focus": "Final new-content assessment before AP exam review. Mirrors the exam: scenario-based MCQs at AP pace (about 1.2 minutes each) and one Article Analysis Question scored on the 7-point rubric. Results guide which units to prioritize in the two-week review.",
+  "lecture_min": 3
+ },
+ {
+  "track": "AP",
+  "session": 81,
+  "title": "Full-Length Timed MCQ Practice Exam",
+  "unit": "AP Exam Review: All Units",
+  "amsco": "AMSCO end-of-book AP practice exam (or AP Classroom full-length MCQ); all Units 0-5",
+  "type": "assessment",
+  "file": "AP/slides/AP-S081-full-length-timed-mcq-practice-exam.pptx",
+  "week_label": "Week of May 3, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to complete 75 AP-style MCQs under timed, exam-like conditions",
+   "Students will be able to apply a pacing plan (checkpoints at Q25, Q50, Q75) and mark-and-return strategy",
+   "Students will be able to generate item-level performance data by unit and science practice for review planning"
+  ],
+  "ap_focus": "Section I is 75 four-choice MCQs in 90 minutes (66.7% of the score). A full, timed, exam-condition run builds pacing (~70 sec per question), stamina, and gives the item-level data S82 uses to target the last week of review.",
+  "lecture_min": 2
+ },
+ {
+  "track": "AP",
+  "session": 82,
+  "title": "MCQ Item Analysis + Timed FRQ Pair (AAQ + EBQ)",
+  "unit": "AP Exam Review: All Units",
+  "amsco": "AMSCO Foundational Practices 0.1-0.4 (research methods, data, argumentation) + AAQ/EBQ practice",
+  "type": "review",
+  "file": "AP/slides/AP-S082-mcq-item-analysis-timed-frq-pair-aaq-ebq.pptx",
+  "week_label": "Week of May 3, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to categorize missed MCQs by unit and error type (content gap, misread, confused pair, pacing)",
+   "Students will be able to answer all six AAQ parts (method, operational definition, statistic, ethics, generalizability, support/refute) in 25 minutes",
+   "Students will be able to write an EBQ claim supported by evidence from two different sources and explained with AP concepts in 45 minutes"
+  ],
+  "ap_focus": "Section II is 2 FRQs in 70 minutes (33.3% of the score): AAQ about 25 min and EBQ about 45 min. Today is a full timed run of both, plus a fast item analysis so the last three review days target real weaknesses instead of guesses.",
+  "lecture_min": 3
+ },
+ {
+  "track": "AP",
+  "session": 83,
+  "title": "High-Yield Review: Units 1-2 + Methods/Stats Blitz",
+  "unit": "AP Exam Review: All Units",
+  "amsco": "AMSCO Topics 0.1-0.4, 1.1-1.6, 2.1-2.8",
+  "type": "review",
+  "file": "AP/slides/AP-S083-high-yield-review-units-1-2-methods-stats-blitz.pptx",
+  "week_label": "Week of May 3, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to distinguish the most-confused research methods and statistics pairs in scenarios",
+   "Students will be able to apply Unit 1 biological concepts (nervous system, neurons, brain, sleep, sensation) to scenarios",
+   "Students will be able to apply Unit 2 cognition concepts (perception, thinking, memory, intelligence) to scenarios"
+  ],
+  "ap_focus": "Research methods (~25% of MCQs) and data interpretation (~10%) appear across every unit and on the AAQ. Units 1-2 are dense with most-confused pairs (sympathetic/parasympathetic, agonist/antagonist, proactive/retroactive, availability/representativeness) that cost easy points.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 84,
+  "title": "High-Yield Review: Units 3-5 Confused Pairs",
+  "unit": "AP Exam Review: All Units",
+  "amsco": "AMSCO Topics 3.1-3.9, 4.1-4.7, 5.1-5.5",
+  "type": "review",
+  "file": "AP/slides/AP-S084-high-yield-review-units-3-5-confused-pairs.pptx",
+  "week_label": "Week of May 10, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to distinguish the most-confused learning and development pairs in scenarios",
+   "Students will be able to distinguish the most-confused social psychology, personality, motivation, and emotion pairs",
+   "Students will be able to distinguish the most-confused health, disorder, and treatment pairs using fictional vignettes"
+  ],
+  "ap_focus": "Units 3-5 supply many concept-application MCQs built on look-alike terms: negative reinforcement vs. punishment, assimilation vs. accommodation, FAE vs. self-serving bias, conformity vs. obedience, the emotion theories, and positive vs. negative symptoms. Nailing these pairs is the fastest score gain in the final week.",
+  "lecture_min": 24
+ },
+ {
+  "track": "AP",
+  "session": 85,
+  "title": "Final Review Game + Exam-Day Game Plan",
+  "unit": "AP Exam Review: All Units",
+  "amsco": "AMSCO Units 0-5 (cumulative)",
+  "type": "review",
+  "file": "AP/slides/AP-S085-final-review-game-exam-day-game-plan.pptx",
+  "week_label": "Week of May 10, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to retrieve and apply concepts from all five units and the foundational practices under time pressure",
+   "Students will be able to describe the exam format, timing, and pacing plan for both sections",
+   "Students will be able to state a personal exam-day routine that supports performance (sleep, arousal, strategy)"
+  ],
+  "ap_focus": "Last class before the Friday May 14 exam. A cumulative mixed-unit game reinforces retrieval across all five units plus methods, and clear logistics (Bluebook, pacing, timing, what to bring) remove avoidable test-day stress so knowledge shows up.",
+  "lecture_min": 15
+ },
+ {
+  "track": "AP",
+  "session": 86,
+  "title": "Psych Jeopardy Tournament",
+  "unit": "Post-Exam Fun Sessions",
+  "amsco": "Game content drawn from AMSCO Units 0-5 (no reading)",
+  "type": "fun",
+  "file": "AP/slides/AP-S086-psych-jeopardy-tournament.pptx",
+  "week_label": "Week of May 17, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to recall and apply psychology concepts in a team game format",
+   "Students will be able to identify the classic studies and researchers behind major findings",
+   "Students will be able to collaborate under time pressure and justify answers to teammates"
+  ],
+  "ap_focus": "Post-exam celebration. The game still uses retrieval practice and team discussion, and the categories revisit high-interest content (classic studies, brain, disorders myths, social experiments) students can carry into college psychology.",
+  "lecture_min": 5
+ },
+ {
+  "track": "AP",
+  "session": 87,
+  "title": "Psychology Escape Room: Escape the Asylum of Myths",
+  "unit": "Post-Exam Fun Sessions",
+  "amsco": "Puzzle content drawn from AMSCO Units 0-5",
+  "type": "fun",
+  "file": "AP/slides/AP-S087-psychology-escape-room-escape-the-asylum-of-myths.pptx",
+  "week_label": "Week of May 17, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to solve psychology-based puzzles that require applying concepts and statistics",
+   "Students will be able to work as a team, dividing tasks and checking one another's reasoning",
+   "Students will be able to reflect on group dynamics (social loafing, leadership, groupthink) during the challenge"
+  ],
+  "ap_focus": "Fun post-exam team challenge. Each puzzle requires applying psychology (statistics, neuroscience, learning, development, research design), so students practice reasoning and teamwork rather than recall alone.",
+  "lecture_min": 8
+ },
+ {
+  "track": "AP",
+  "session": 88,
+  "title": "Psych at the Movies: Inside Out 2",
+  "unit": "Post-Exam Fun Sessions",
+  "amsco": "Concepts from AMSCO Topics 2.3-2.7 (memory), 3.4-3.6 (adolescent development), 4.3 (social influence), 4.7 (emotion), 5.4 (anxiety)",
+  "type": "fun",
+  "file": "AP/slides/AP-S088-psych-at-the-movies-inside-out-2.pptx",
+  "week_label": "Week of May 17, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to identify accurate and inaccurate portrayals of psychological concepts in a film",
+   "Students will be able to apply emotion, development, social, and memory concepts to specific scenes",
+   "Students will be able to discuss anxiety as a normal, adaptive emotion and how it differs from a disorder"
+  ],
+  "ap_focus": "Fun film analysis. Pixar's Inside Out 2 (rated PG) dramatizes emotion, adolescent identity, peer influence, memory, and anxiety. Students practice the core AP skill of applying concepts to a scenario - just with a movie as the scenario.",
+  "lecture_min": 8
+ },
+ {
+  "track": "AP",
+  "session": 89,
+  "title": "Psych Olympics: Demos, Illusions & Myth-Busting",
+  "unit": "Post-Exam Fun Sessions",
+  "amsco": "Concepts from AMSCO Topics 0.2 (experiments), 1.4 (cerebellum), 1.6 (sensation), 2.1 (perception), 2.3-2.7 (memory)",
+  "type": "fun",
+  "file": "AP/slides/AP-S089-psych-olympics-demos-illusions-and-myth-busting.pptx",
+  "week_label": "Week of May 24, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to run quick classic demonstrations (Stroop, reaction time, two-point threshold, false memory)",
+   "Students will be able to identify the IV, DV, and a confound in each mini-experiment",
+   "Students will be able to test a popular psychology myth and explain the evidence"
+  ],
+  "ap_focus": "Hands-on fun. Each station is a real mini-experiment with an IV and DV, so students experience the sensation, perception, attention, and memory phenomena they studied and practice designing quick tests of popular myths.",
+  "lecture_min": 14
+ },
+ {
+  "track": "AP",
+  "session": 90,
+  "title": "AP Psych Awards + Letters to Next Year's Class",
+  "unit": "Post-Exam Fun Sessions",
+  "amsco": "Course wrap-up: AMSCO Units 0-5 in reflection",
+  "type": "fun",
+  "file": "AP/slides/AP-S090-ap-psych-awards-letters-to-next-year-s-class.pptx",
+  "week_label": "Week of May 24, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to reflect on which study strategies and concepts mattered most this year",
+   "Students will be able to write evidence-based advice for future AP Psychology students",
+   "Students will be able to celebrate classmates' strengths using psychology concepts"
+  ],
+  "ap_focus": "Celebration and reflection. Writing advice to next year's students uses metacognition and retrieval of the year's most useful study strategies (testing effect, spacing), and the awards celebrate every student with psych-themed titles.",
+  "lecture_min": 8
+ },
+ {
+  "track": "Regular",
+  "session": 1,
+  "title": "Welcome to Psychology: Myths, Science & Careers",
+  "unit": "Intro: The Science of Psychology",
+  "amsco": "AMSCO Introduction / Topic 0.1 (preview)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S001-welcome-to-psychology-myths-science-and-careers.pptx",
+  "week_label": "Week of Aug 24, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Define psychology as the scientific study of behavior and mental processes",
+   "Explain why common sense is not enough (hindsight bias and overconfidence)",
+   "Test popular psychology myths against evidence",
+   "Describe at least three psychology careers and what each one does"
+  ],
+  "ap_focus": "AP-core connection: the AP exam is about using psychology as a SCIENCE, not common sense. Today students see why we need evidence (hindsight bias, overconfidence) - the reason research methods matter all year.",
+  "lecture_min": 25
+ },
+ {
+  "track": "Regular",
+  "session": 2,
+  "title": "Psychological Perspectives: Many Ways to Explain",
+  "unit": "Intro: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.1",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S002-psychological-perspectives-many-ways-to-explain.pptx",
+  "week_label": "Week of Aug 24, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Describe the main psychological perspectives and the key question each asks",
+   "Apply perspectives to explain an everyday behavior",
+   "Explain the biopsychosocial approach and why psychologists combine perspectives"
+  ],
+  "ap_focus": "AP-core connection: about two-thirds of AP multiple-choice questions are Concept Application - read a short scenario and pick the concept or perspective that explains it. Today we practice exactly that skill.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 3,
+  "title": "Research Methods I: Asking Questions Scientifically",
+  "unit": "Intro: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.2",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S003-research-methods-i-asking-questions-scientifically.pptx",
+  "week_label": "Week of Aug 24, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Explain the steps of the scientific method, including a testable (falsifiable) hypothesis",
+   "Write an operational definition for a variable",
+   "Identify case studies, naturalistic observation, and surveys, with one strength and one limit of each",
+   "Interpret a correlation and explain why correlation does not prove causation"
+  ],
+  "ap_focus": "AP-core connection: research methods are about a quarter of AP multiple-choice questions and part of the AP free-response. Naming the method, writing an operational definition, and knowing that correlation does not prove causation are tested every year.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 4,
+  "title": "Research Methods II: The Experiment",
+  "unit": "Intro: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.2",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S004-research-methods-ii-the-experiment.pptx",
+  "week_label": "Week of Aug 31, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Identify the independent and dependent variables in an experiment",
+   "Explain how experimental and control groups and random assignment allow cause-and-effect conclusions",
+   "Distinguish random sampling from random assignment",
+   "Identify confounding variables, placebo effects, and how blind procedures reduce bias"
+  ],
+  "ap_focus": "AP-core connection: identifying the IV and DV, telling random SAMPLING (who is in the study) from random ASSIGNMENT (which group they are in), and spotting confounds are some of the most-tested AP skills, in both MCQs and the free-response AAQ.",
+  "lecture_min": 30
+ },
+ {
+  "track": "Regular",
+  "session": 5,
+  "title": "Research Ethics + Our Class Experiment",
+  "unit": "Intro: The Science of Psychology",
+  "amsco": "AMSCO Topic 0.2",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S005-research-ethics-our-class-experiment.pptx",
+  "week_label": "Week of Aug 31, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Explain the main ethical guidelines: IRB, consent/assent, protection from harm, confidentiality, debriefing",
+   "Evaluate whether a study is ethical and suggest how to fix problems",
+   "Run a class experiment and identify its hypothesis, IV, DV, and random assignment"
+  ],
+  "ap_focus": "AP-core connection: every AP free-response Article Analysis question asks students to name an ethical guideline and explain how it was applied. Running a real experiment also locks in IV, DV, and random assignment.",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 6,
+  "title": "Data, Statistics & Making a Claim (CER)",
+  "unit": "Intro: The Science of Psychology",
+  "amsco": "AMSCO Topics 0.3-0.4",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S006-data-statistics-and-making-a-claim-cer.pptx",
+  "week_label": "Week of Sep 7, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Calculate the mean, median, mode, and range for a data set",
+   "Explain what standard deviation tells us and describe a normal curve and skewed distributions",
+   "Read a graph and identify a misleading graph",
+   "Write a Claim-Evidence-Reasoning paragraph using evidence from study summaries"
+  ],
+  "ap_focus": "AP-core connection: the AP exam asks students to read graphs, compare means, interpret a correlation, and spot skew. The EBQ free-response is a claim-evidence-reasoning argument from sources - today's CER is a small version of it.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 7,
+  "title": "Foundations Quiz + Lab Report Project Kickoff",
+  "unit": "Intro: The Science of Psychology",
+  "amsco": "AMSCO Topics 0.1-0.4 (assessment); preview Topic 1.1",
+  "type": "assessment",
+  "file": "Regular/slides/REG-S007-foundations-quiz-lab-report-project-kickoff.pptx",
+  "week_label": "Week of Sep 7, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Demonstrate understanding of perspectives, research methods, ethics, and statistics on a scenario-based quiz",
+   "Begin a lab report that explains the class Stroop experiment's method, results, and ethics",
+   "Connect research methods to the upcoming Unit 1 topic of heredity and environment"
+  ],
+  "ap_focus": "AP-core connection: this quiz uses AP-style scenario questions on the exact skills the AP exam weights most - applying perspectives, identifying IV/DV, sampling vs. assignment, ethics, and descriptive statistics.",
+  "lecture_min": 10
+ },
+ {
+  "track": "Regular",
+  "session": 8,
+  "title": "Nature, Nurture & Twin Studies",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.1",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S008-nature-nurture-and-twin-studies.pptx",
+  "week_label": "Week of Sep 7, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to explain that behavior comes from heredity AND environment working together",
+   "Students will be able to describe how twin and adoption studies help separate genes from environment",
+   "Students will be able to correctly explain heritability as a group statistic, not a personal one",
+   "Students will be able to give an evolutionary explanation for a common human behavior"
+  ],
+  "ap_focus": "AP-core connection: The AP exam loves asking WHY twin and adoption studies help separate genes from environment, and what heritability really means (it describes groups, not one person).",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 9,
+  "title": "The Nervous System: Organization & Reflexes",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.2",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S009-the-nervous-system-organization-and-reflexes.pptx",
+  "week_label": "Week of Sep 14, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to sort the nervous system into CNS and PNS, and the PNS into somatic and autonomic",
+   "Students will be able to identify whether the sympathetic or parasympathetic division is active in a scenario",
+   "Students will be able to explain how a spinal reflex works without the brain",
+   "Students will be able to identify the IV and DV in a simple reaction-time demo"
+  ],
+  "ap_focus": "AP-core connection: The AP exam gives short scenarios and asks which division is active. Know sympathetic (fight-or-flight) vs. parasympathetic (rest-and-digest) and somatic vs. autonomic cold.",
+  "lecture_min": 20
+ },
+ {
+  "track": "Regular",
+  "session": 10,
+  "title": "The Neuron and How It Fires",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.3 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S010-the-neuron-and-how-it-fires.pptx",
+  "week_label": "Week of Sep 14, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to label and give the job of each part of a neuron",
+   "Students will be able to describe how an action potential travels down the axon",
+   "Students will be able to explain the all-or-nothing principle and the refractory period",
+   "Students will be able to tell sensory neurons, motor neurons, and interneurons apart"
+  ],
+  "ap_focus": "AP-core connection: The AP exam tests neuron parts, the action potential, the all-or-nothing principle, the refractory period, and myelin. You will see neuron diagrams and 'what happens next' questions.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 11,
+  "title": "Neurotransmitters, Agonists & Antagonists",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.3 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S011-neurotransmitters-agonists-and-antagonists.pptx",
+  "week_label": "Week of Sep 21, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to explain how neurons communicate across the synapse, including reuptake",
+   "Students will be able to match 8 major neurotransmitters to their main functions",
+   "Students will be able to classify a drug action as agonist, antagonist, or reuptake inhibitor",
+   "Students will be able to compare neurotransmitters (fast, local) with hormones (slower, through blood)"
+  ],
+  "ap_focus": "AP-core connection: Matching a neurotransmitter to its job (and the disorder linked to too much or too little) and telling agonists from antagonists and reuptake inhibitors are among the most-tested Unit 1 questions.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 12,
+  "title": "Psychoactive Drugs and the Brain",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.3 (part 3)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S012-psychoactive-drugs-and-the-brain.pptx",
+  "week_label": "Week of Sep 21, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to classify psychoactive drugs into stimulants, depressants, opioids, and hallucinogens",
+   "Students will be able to explain how drugs act on neurotransmitters such as dopamine, GABA, and endorphins",
+   "Students will be able to define tolerance, withdrawal, and addiction and apply them to a scenario",
+   "Students will be able to identify the IV, DV, and a limitation in a drug-related study"
+  ],
+  "ap_focus": "AP-core connection: The AP exam asks you to classify drugs (stimulant, depressant, opioid, hallucinogen), explain tolerance and withdrawal, and connect drugs to the agonist/antagonist ideas from last class.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 13,
+  "title": "The Brain from the Bottom Up",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.4 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S013-the-brain-from-the-bottom-up.pptx",
+  "week_label": "Week of Sep 21, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to identify the functions of the brainstem structures (medulla, pons, reticular activating system)",
+   "Students will be able to explain the roles of the cerebellum and thalamus",
+   "Students will be able to describe the limbic system: hypothalamus, pituitary, hippocampus, amygdala",
+   "Students will be able to apply brain structures to injury or behavior scenarios"
+  ],
+  "ap_focus": "AP-core connection: The AP exam gives a behavior or injury and asks which brain structure is involved. Medulla, reticular activating system, cerebellum, thalamus, hypothalamus, hippocampus, and amygdala are must-knows.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 14,
+  "title": "The Cerebral Cortex and the Split Brain",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.4 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S014-the-cerebral-cortex-and-the-split-brain.pptx",
+  "week_label": "Week of Sep 28, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to identify the four lobes and the main job of each",
+   "Students will be able to tell the motor cortex from the somatosensory cortex and explain contralateral control",
+   "Students will be able to compare Broca's and Wernicke's aphasia using patient examples",
+   "Students will be able to predict the results of a split-brain experiment"
+  ],
+  "ap_focus": "AP-core connection: Expect AP questions on the four lobes, motor vs. somatosensory cortex, the prefrontal cortex, Broca's vs. Wernicke's aphasia, contralateral control, and split-brain experiments (what the patient can say vs. do).",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 15,
+  "title": "Brain Tools, Plasticity & Brain-Model Workshop",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.4 (part 3)",
+  "type": "project",
+  "file": "Regular/slides/REG-S015-brain-tools-plasticity-and-brain-model-workshop.pptx",
+  "week_label": "Week of Sep 28, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to choose the best research tool (EEG, fMRI, PET, MRI/CT, lesion, case study) for a question",
+   "Students will be able to explain neuroplasticity with a real-world example",
+   "Students will be able to use the Phineas Gage case to explain the frontal lobe and the limits of case studies",
+   "Students will be able to make accurate progress on a brain-model project"
+  ],
+  "ap_focus": "AP-core connection: The AP exam asks which research tool answers which question (EEG for timing/electrical activity, fMRI for active areas, lesion and case studies for cause and effect) and about neuroplasticity. These are research-method questions.",
+  "lecture_min": 20
+ },
+ {
+  "track": "Regular",
+  "session": 16,
+  "title": "Sleep Cycles, Circadian Rhythm & Dreams",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.5 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S016-sleep-cycles-circadian-rhythm-and-dreams.pptx",
+  "week_label": "Week of Oct 5, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to explain consciousness and the circadian rhythm, including the role of light and melatonin",
+   "Students will be able to describe what happens in NREM stages 1-3 and REM sleep",
+   "Students will be able to read a hypnogram (sleep-cycle graph) of one night of sleep",
+   "Students will be able to compare the activation-synthesis and consolidation theories of dreaming"
+  ],
+  "ap_focus": "AP-core connection: AP questions ask you to identify sleep stages from brain-wave descriptions or a hypnogram graph, explain circadian rhythm, REM rebound, and compare activation-synthesis vs. consolidation dream theories.",
+  "lecture_min": 28
+ },
+ {
+  "track": "Regular",
+  "session": 17,
+  "title": "Sleep Disorders, Sleep Loss & Our Sleep Data",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.5 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S017-sleep-disorders-sleep-loss-and-our-sleep-data.pptx",
+  "week_label": "Week of Oct 5, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to identify five sleep disorders from symptom descriptions",
+   "Students will be able to explain effects of sleep deprivation on memory, mood, and safety",
+   "Students will be able to calculate mean, median, and range from class sleep diary data",
+   "Students will be able to write a CER on sleep and mood while separating correlation from causation"
+  ],
+  "ap_focus": "AP-core connection: AP questions describe a person's symptoms and ask for the sleep disorder (insomnia, narcolepsy, sleep apnea, REM sleep behavior disorder, sleepwalking). Data questions use class-style data: mean, median, correlation vs. causation.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 18,
+  "title": "Sensation Basics and Vision",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.6 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S018-sensation-basics-and-vision.pptx",
+  "week_label": "Week of Oct 5, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to define sensation, transduction, absolute threshold, and difference threshold",
+   "Students will be able to apply Weber's law and sensory adaptation to everyday scenarios",
+   "Students will be able to trace light through the eye and compare rods and cones",
+   "Students will be able to explain color vision with trichromatic and opponent-process theories"
+  ],
+  "ap_focus": "AP-core connection: The AP exam tests absolute vs. difference threshold, Weber's law word problems, sensory adaptation, transduction, rods vs. cones, the blind spot, and trichromatic vs. opponent-process theory (afterimages).",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 19,
+  "title": "Hearing, Taste, Smell, Touch & Pain",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topic 1.6 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S019-hearing-taste-smell-touch-and-pain.pptx",
+  "week_label": "Week of Oct 12, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to trace sound through the ear and explain how pitch is coded (place and frequency theories)",
+   "Students will be able to tell conduction from sensorineural hearing loss",
+   "Students will be able to explain taste, smell, and sensory interaction",
+   "Students will be able to explain gate-control theory of pain and the vestibular and kinesthetic senses"
+  ],
+  "ap_focus": "AP-core connection: The AP exam asks about the cochlea and hair cells, place vs. frequency theory of pitch, conduction vs. sensorineural hearing loss, smell bypassing the thalamus, sensory interaction, and gate-control theory of pain.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 20,
+  "title": "Unit 1 Review: Brain Model Gallery + Review Game",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topics 1.1-1.6 (review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S020-unit-1-review-brain-model-gallery-review-game.pptx",
+  "week_label": "Week of Oct 12, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to apply Unit 1 concepts to new scenarios in a team review game",
+   "Students will be able to explain brain structures and functions using a classmate's brain model",
+   "Students will be able to identify their weakest Unit 1 topics and make a study plan for the test",
+   "Students will be able to analyze a short study for IV, DV, and correlation vs. causation"
+  ],
+  "ap_focus": "AP-core connection: Unit 1 is 15-25% of the AP exam. The highest-yield ideas are twin/adoption logic, sympathetic vs. parasympathetic, all-or-nothing firing, agonists vs. antagonists, brain structure scenarios, split brain, sleep stages, and Weber's law.",
+  "lecture_min": 10
+ },
+ {
+  "track": "Regular",
+  "session": 21,
+  "title": "Unit 1 Test: Biological Bases of Behavior",
+  "unit": "Unit 1: Biological Bases of Behavior",
+  "amsco": "AMSCO Topics 1.1-1.6 (assessment)",
+  "type": "assessment",
+  "file": "Regular/slides/REG-S021-unit-1-test-biological-bases-of-behavior.pptx",
+  "week_label": "Week of Oct 19, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to apply Unit 1 concepts to scenario-based multiple-choice questions",
+   "Students will be able to analyze a short study by identifying the method, variables, and a limitation",
+   "Students will be able to reflect on their test strategy and set a goal for Unit 2"
+  ],
+  "ap_focus": "AP-core connection: The test mirrors the AP exam style: scenario multiple-choice questions (about 2/3 concept application, plus research methods and data) and a short study analysis like a simplified AP Article Analysis Question.",
+  "lecture_min": 8
+ },
+ {
+  "track": "Regular",
+  "session": 22,
+  "title": "Perception I: Seeing What We Expect",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.1 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S022-perception-i-seeing-what-we-expect.pptx",
+  "week_label": "Week of Oct 19, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to explain the difference between sensation and perception",
+   "Students will be able to label examples of bottom-up and top-down processing",
+   "Students will be able to explain how schemas and perceptual set change what we perceive",
+   "Students will be able to identify selective attention, inattentional blindness, and change blindness in scenarios"
+  ],
+  "ap_focus": "AP-core connection: The AP exam loves scenarios asking 'Is this bottom-up or top-down?' and 'Which attention failure is this?' Being able to label perceptual set, inattentional blindness, and change blindness in a story is the key skill.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 23,
+  "title": "Perception II: Gestalt, Depth Cues & Illusions",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.1 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S023-perception-ii-gestalt-depth-cues-and-illusions.pptx",
+  "week_label": "Week of Oct 19, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to identify Gestalt principles (figure-ground, proximity, similarity, closure) in images",
+   "Students will be able to tell binocular depth cues from monocular depth cues",
+   "Students will be able to name the monocular cue used in a photo or drawing",
+   "Students will be able to explain perceptual constancy and why illusions fool us"
+  ],
+  "ap_focus": "AP-core connection: Expect MCQs that describe a picture or situation and ask which depth cue or Gestalt principle is being used. Know binocular cues (retinal disparity, convergence) vs. monocular cues, and perceptual constancy.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 24,
+  "title": "Thinking & Problem-Solving",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.2 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S024-thinking-and-problem-solving.pptx",
+  "week_label": "Week of Oct 26, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to explain concepts and prototypes and give examples",
+   "Students will be able to compare algorithms and heuristics as problem-solving strategies",
+   "Students will be able to identify mental set and functional fixedness as obstacles to solving problems",
+   "Students will be able to distinguish convergent and divergent thinking and describe executive functions"
+  ],
+  "ap_focus": "AP-core connection: The AP exam tests whether you can spot algorithms vs. heuristics, mental set, and functional fixedness in short stories. These are some of the most common Unit 2 MCQ answer choices.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 25,
+  "title": "Judgment, Decisions & Biases",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.2 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S025-judgment-decisions-and-biases.pptx",
+  "week_label": "Week of Oct 26, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to distinguish the availability and representativeness heuristics in scenarios",
+   "Students will be able to explain framing, priming, gambler's fallacy, and sunk-cost fallacy",
+   "Students will be able to identify the IV, DV, and need for random assignment in a framing experiment",
+   "Students will be able to spot cognitive biases in ads and news"
+  ],
+  "ap_focus": "AP-core connection: The availability vs. representativeness heuristic and the framing effect are among the most tested Unit 2 ideas. The AP exam also asks you to identify the IV and DV in a framing experiment - which we will run today.",
+  "lecture_min": 20
+ },
+ {
+  "track": "Regular",
+  "session": 26,
+  "title": "Introduction to Memory: Types & Models",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.3",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S026-introduction-to-memory-types-and-models.pptx",
+  "week_label": "Week of Nov 2, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to classify memories as explicit (episodic, semantic) or implicit (procedural)",
+   "Students will be able to describe the three stages of the Atkinson-Shiffrin model",
+   "Students will be able to identify the parts of the working-memory model",
+   "Students will be able to explain why deep (semantic) processing leads to better memory than shallow processing"
+  ],
+  "ap_focus": "AP-core connection: The AP exam often asks you to classify a memory as explicit (episodic or semantic) or implicit (procedural), and to place information in the right part of the Atkinson-Shiffrin or working-memory model. Levels of processing (deep vs. shallow) is also high-yield.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 27,
+  "title": "Encoding: Getting Information In",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.4",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S027-encoding-getting-information-in.pptx",
+  "week_label": "Week of Nov 2, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to explain and use chunking, mnemonics, and the method of loci",
+   "Students will be able to explain the spacing effect (distributed vs. massed practice)",
+   "Students will be able to graph and interpret the serial position curve (primacy and recency)",
+   "Students will be able to apply encoding strategies to their own studying"
+  ],
+  "ap_focus": "AP-core connection: The serial position effect (primacy and recency) shows up on the AP exam as a graph to interpret, and the spacing effect, chunking, and mnemonics appear as 'which strategy is this student using?' questions.",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 28,
+  "title": "Storage: Sensory Memory to Long-Term Memory",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.5",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S028-storage-sensory-memory-to-long-term-memory.pptx",
+  "week_label": "Week of Nov 2, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to compare sensory memory (iconic and echoic), short-term memory, and long-term memory",
+   "Students will be able to explain consolidation and the role of sleep",
+   "Students will be able to distinguish anterograde from retrograde amnesia",
+   "Students will be able to evaluate the case-study method using the case of H.M."
+  ],
+  "ap_focus": "AP-core connection: The AP exam tests the capacity and duration of each memory store, iconic vs. echoic memory, and anterograde vs. retrograde amnesia (often through a case like H.M.). Case-study strengths and limits are a research-methods favorite.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 29,
+  "title": "Retrieval: Getting Memories Out",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.6",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S029-retrieval-getting-memories-out.pptx",
+  "week_label": "Week of Nov 9, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to compare recall, recognition, and relearning",
+   "Students will be able to explain how retrieval cues help memory",
+   "Students will be able to identify context-dependent, state-dependent, and mood-congruent memory",
+   "Students will be able to apply the testing effect and metacognition to their own studying"
+  ],
+  "ap_focus": "AP-core connection: Context-dependent, state-dependent, and mood-congruent memory are classic AP scenario questions, and the testing effect is both tested and the best study strategy for the exam. Designing a memory experiment (IV/DV/control) practices the AAQ research skills.",
+  "lecture_min": 20
+ },
+ {
+  "track": "Regular",
+  "session": 30,
+  "title": "Forgetting & False Memories",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.7",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S030-forgetting-and-false-memories.pptx",
+  "week_label": "Week of Nov 9, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to read and explain the Ebbinghaus forgetting curve",
+   "Students will be able to distinguish encoding failure, proactive interference, and retroactive interference",
+   "Students will be able to explain the misinformation effect, source amnesia, and imagination inflation",
+   "Students will be able to evaluate eyewitness testimony using constructive memory"
+  ],
+  "ap_focus": "AP-core connection: Proactive vs. retroactive interference and the misinformation effect (Loftus) are among the most-tested memory topics. The AP exam also asks you to read the Ebbinghaus forgetting curve and to discuss ethics in memory research.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 31,
+  "title": "Memory Lab: Can We Create a False Memory?",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topics 2.3-2.7 (memory synthesis lab)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S031-memory-lab-can-we-create-a-false-memory.pptx",
+  "week_label": "Week of Nov 16, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to run a memory experiment using a standardized procedure",
+   "Students will be able to identify the hypothesis, IV, DV, and operational definitions of the lab",
+   "Students will be able to calculate and interpret percentages and means from class data",
+   "Students will be able to connect the results to constructive memory, levels of processing, and retrieval"
+  ],
+  "ap_focus": "AP-core connection: The AP exam's Article Analysis Question asks you to identify research methods, variables, statistics, ethics, and generalizability. Running a real memory experiment (and calculating means and percentages) practices every one of those skills while reviewing memory concepts.",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 32,
+  "title": "Intelligence I: Theories & Building Fair Tests",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.8 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S032-intelligence-i-theories-and-building-fair-tests.pptx",
+  "week_label": "Week of Nov 16, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to compare general intelligence (g), multiple intelligences, and fluid vs. crystallized intelligence",
+   "Students will be able to distinguish achievement tests from aptitude tests",
+   "Students will be able to explain standardization and use the normal curve to interpret IQ scores",
+   "Students will be able to distinguish reliability from validity and critique a test using both"
+  ],
+  "ap_focus": "AP-core connection: The AP exam regularly asks you to tell reliability from validity, standardization from norms, and achievement from aptitude tests, and to read the normal curve (mean 100, SD 15). Fluid vs. crystallized intelligence and general intelligence (g) are also high-yield.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 33,
+  "title": "Intelligence II: Is This Test Fair? Mindset & Bias",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topic 2.8 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S033-intelligence-ii-is-this-test-fair-mindset-and-bias.pptx",
+  "week_label": "Week of Nov 16, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to explain the Flynn effect and what it suggests about environment and intelligence",
+   "Students will be able to describe how intellectual disability and giftedness are defined",
+   "Students will be able to evaluate intelligence tests for cultural bias and explain historical misuse",
+   "Students will be able to explain stereotype threat and fixed vs. growth mindset with examples"
+  ],
+  "ap_focus": "AP-core connection: The AP exam asks about stereotype threat, the Flynn effect, fixed vs. growth mindset, and cultural bias in testing - often in scenarios or in an Evidence-Based Question where you must use studies as evidence. Ethics and historical misuse of tests are also tested.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 34,
+  "title": "Unit 2 Workshop: Cognition Stations",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topics 2.1-2.8 (review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S034-unit-2-workshop-cognition-stations.pptx",
+  "week_label": "Week of Nov 30, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to apply Unit 2 concepts (perception, thinking, memory, intelligence) to new scenarios",
+   "Students will be able to tell apart the most-confused pairs in Unit 2",
+   "Students will be able to identify IV, DV, operational definitions, and limitations in a cognition study",
+   "Students will be able to write a CER that uses data from a study as evidence"
+  ],
+  "ap_focus": "AP-core connection: On the AP exam, about two-thirds of questions ask you to APPLY concepts to scenarios, and about a quarter test research methods. Today's stations practice exactly that across all of Unit 2, plus a CER using study data like the Evidence-Based Question.",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 35,
+  "title": "Unit 2 Review Game: Cognition Jeopardy",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topics 2.1-2.8 (review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S035-unit-2-review-game-cognition-jeopardy.pptx",
+  "week_label": "Week of Nov 30, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to apply Unit 2 vocabulary to fast scenario questions",
+   "Students will be able to explain why wrong answer choices are wrong",
+   "Students will be able to identify their own weakest Unit 2 topics and make a plan to study them"
+  ],
+  "ap_focus": "AP-core connection: The game questions are written like AP multiple-choice items - short scenarios where you must pick the concept. Practicing many fast scenario questions builds the concept-application skill that makes up about 65% of the AP exam.",
+  "lecture_min": 8
+ },
+ {
+  "track": "Regular",
+  "session": 36,
+  "title": "Unit 2 Test: Cognition",
+  "unit": "Unit 2: Cognition",
+  "amsco": "AMSCO Topics 2.1-2.8 (assessment)",
+  "type": "assessment",
+  "file": "Regular/slides/REG-S036-unit-2-test-cognition.pptx",
+  "week_label": "Week of Dec 7, 2026",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to apply Unit 2 concepts to new multiple-choice scenarios",
+   "Students will be able to analyze a cognition study for research-method elements",
+   "Students will be able to write a CER using statistics from a study as evidence"
+  ],
+  "ap_focus": "AP-core connection: The test mirrors the AP format at a Regular level: scenario-based multiple-choice questions (concept application and research methods) plus a CER that uses data from a study, similar to the AP Evidence-Based Question.",
+  "lecture_min": 4
+ },
+ {
+  "track": "Regular",
+  "session": 37,
+  "title": "Semester Review I: Science of Psych + Biological Bases",
+  "unit": "Semester 1 Review & Final",
+  "amsco": "AMSCO Topics 0.1-0.4 and 1.1-1.6 (review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S037-semester-review-i-science-of-psych-biological-base.pptx",
+  "week_label": "Week of Dec 7, 2026",
+  "slot": "2 of 3",
+  "objectives": [
+   "Apply research-methods vocabulary (IV, DV, sampling vs. assignment, ethics, statistics) to new studies",
+   "Identify nervous-system divisions, neuron parts, and neurotransmitters in scenarios",
+   "Match brain regions, sleep stages, and sensation concepts to real-life examples",
+   "Identify personal weak spots and make a study plan for the final"
+  ],
+  "ap_focus": "AP-core connection: the highest-yield Semester 1 ideas from these units are IV/DV and random assignment, sympathetic vs. parasympathetic, neurotransmitters and agonists/antagonists, brain-region scenarios, sleep stages, and thresholds/Weber's law.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 38,
+  "title": "Semester Review II: Cognition + Review Game",
+  "unit": "Semester 1 Review & Final",
+  "amsco": "AMSCO Topics 2.1-2.8 (review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S038-semester-review-ii-cognition-review-game.pptx",
+  "week_label": "Week of Dec 7, 2026",
+  "slot": "3 of 3",
+  "objectives": [
+   "Apply perception concepts (top-down/bottom-up, Gestalt, depth cues) to scenarios",
+   "Identify heuristics and thinking errors in everyday decisions",
+   "Explain memory models, encoding strategies, and causes of forgetting",
+   "Distinguish reliability from validity and fluid from crystallized intelligence"
+  ],
+  "ap_focus": "AP-core connection: Unit 2 is packed with AP-favorite scenario concepts - top-down processing, heuristics, framing, serial position effect, interference, the misinformation effect, and reliability vs. validity.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 39,
+  "title": "Semester 1 Final Exam",
+  "unit": "Semester 1 Review & Final",
+  "amsco": "AMSCO Topics 0.1-0.4, 1.1-1.6, 2.1-2.8 (assessment)",
+  "type": "assessment",
+  "file": "Regular/slides/REG-S039-semester-1-final-exam.pptx",
+  "week_label": "Week of Dec 14, 2026",
+  "slot": "1 of 2",
+  "objectives": [
+   "Apply concepts from the science of psychology, biological bases, and cognition to new scenarios",
+   "Analyze a summarized study: method, variables, ethics, statistics, and generalizability",
+   "Use test-taking strategies (clue words, process of elimination) on scenario questions"
+  ],
+  "ap_focus": "AP-core connection: the final mirrors AP structure in simpler form - scenario-based multiple choice (concept application, research methods, data) plus a short study analysis like the AP Article Analysis Question.",
+  "lecture_min": 5
+ },
+ {
+  "track": "Regular",
+  "session": 40,
+  "title": "Semester 1 Project Showcase & Reflection",
+  "unit": "Semester 1 Review & Final",
+  "amsco": "AMSCO Topics 0.1-2.8 (synthesis); preview Topic 3.1",
+  "type": "project",
+  "file": "Regular/slides/REG-S040-semester-1-project-showcase-and-reflection.pptx",
+  "week_label": "Week of Dec 14, 2026",
+  "slot": "2 of 2",
+  "objectives": [
+   "Present a Semester 1 project and explain the psychology concepts and research methods behind it",
+   "Give specific, evidence-based peer feedback using a rubric",
+   "Reflect on growth in the four core skills and set a goal for Semester 2"
+  ],
+  "ap_focus": "AP-core connection: explaining your own study's method, variables, results, and limits out loud is the same thinking the AP Article Analysis Question demands - and it builds confidence for students considering AP next year.",
+  "lecture_min": 15
+ },
+ {
+  "track": "Regular",
+  "session": 41,
+  "title": "Welcome Back! How Psychologists Study Development",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.1",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S041-welcome-back-how-psychologists-study-development.pptx",
+  "week_label": "Week of Jan 4, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to reconnect with class routines and set a Semester 2 goal",
+   "Students will be able to explain continuity vs. stages, stability vs. change, and nature vs. nurture",
+   "Students will be able to compare cross-sectional and longitudinal designs and name a weakness of each",
+   "Students will be able to choose the best design for a developmental research question"
+  ],
+  "ap_focus": "AP-core connection: The AP exam loves asking which research design fits a developmental question. Know cross-sectional vs. longitudinal designs, their weaknesses (cohort effects, attrition), and the big debates: continuity vs. stages, stability vs. change, nature vs. nurture.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 42,
+  "title": "Physical Development: Womb to Old Age",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.2",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S042-physical-development-womb-to-old-age.pptx",
+  "week_label": "Week of Jan 4, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to describe the prenatal stages and explain how teratogens can harm development",
+   "Students will be able to identify newborn reflexes and explain maturation in motor development",
+   "Students will be able to distinguish critical and sensitive periods and primary vs. secondary sex characteristics",
+   "Students will be able to evaluate whether a study's results generalize to other groups"
+  ],
+  "ap_focus": "AP-core connection: Teratogens, newborn reflexes (rooting, sucking, grasping), critical vs. sensitive periods, maturation, and primary vs. secondary sex characteristics show up as scenario questions. Expect to identify a reflex or decide if a study's findings generalize.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 43,
+  "title": "Gender Research + Piaget: Schemas and Infancy",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topics 3.3 and 3.4 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S043-gender-research-piaget-schemas-and-infancy.pptx",
+  "week_label": "Week of Jan 4, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to define sex, gender, gender roles, gender identity, and sexual orientation using research terms",
+   "Students will be able to describe biological and social influences on gender, including gender schema theory",
+   "Students will be able to explain schemas and distinguish assimilation from accommodation",
+   "Students will be able to describe the sensorimotor stage and object permanence"
+  ],
+  "ap_focus": "AP-core connection: AP questions on 3.3 focus on definitions (sex vs. gender, gender roles, gender identity) and how biology and social learning both play a part. In 3.4, assimilation vs. accommodation and object permanence are among the most-tested ideas in Unit 3.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 44,
+  "title": "Piaget's Stages: Conservation Lab",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.4 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S044-piaget-s-stages-conservation-lab.pptx",
+  "week_label": "Week of Jan 11, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to describe the preoperational, concrete operational, and formal operational stages",
+   "Students will be able to explain egocentrism and conservation using Piaget's tasks",
+   "Students will be able to identify a child's stage from a described behavior and justify it",
+   "Students will be able to name one criticism of Piaget's theory"
+  ],
+  "ap_focus": "AP-core connection: Expect AP scenarios that describe a child's behavior and ask for the stage: egocentrism and lack of conservation = preoperational; conservation and logic about real objects = concrete operational; abstract and hypothetical thinking = formal operational.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 45,
+  "title": "Vygotsky, Theory of Mind & the Aging Mind",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.4 (part 3)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S045-vygotsky-theory-of-mind-and-the-aging-mind.pptx",
+  "week_label": "Week of Jan 11, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to explain Vygotsky's zone of proximal development and scaffolding",
+   "Students will be able to compare Vygotsky's and Piaget's views of cognitive development",
+   "Students will be able to explain theory of mind using a false-belief task",
+   "Students will be able to distinguish fluid and crystallized intelligence in aging"
+  ],
+  "ap_focus": "AP-core connection: AP questions ask students to apply the zone of proximal development and scaffolding to a tutoring or classroom scenario, recognize a false-belief (theory of mind) task, and know that fluid intelligence declines with age while crystallized intelligence holds steady or grows.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 46,
+  "title": "How Babies Learn to Talk: Language Development",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.5",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S046-how-babies-learn-to-talk-language-development.pptx",
+  "week_label": "Week of Jan 18, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to define phonemes, morphemes, semantics, and syntax (grammar)",
+   "Students will be able to describe the stages from babbling to telegraphic speech",
+   "Students will be able to identify overgeneralization in children's speech",
+   "Students will be able to explain the critical period for language and the idea of linguistic relativity"
+  ],
+  "ap_focus": "AP-core connection: The AP exam asks students to identify phonemes vs. morphemes, recognize telegraphic speech and overgeneralization in a child's sentence, and know the evidence for a critical (sensitive) period for language.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 47,
+  "title": "Attachment: Harlow's Monkeys & the Strange Situation",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.6 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S047-attachment-harlow-s-monkeys-and-the-strange-situat.pptx",
+  "week_label": "Week of Jan 18, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to explain Harlow's findings about contact comfort and his study's ethics",
+   "Students will be able to describe the Strange Situation and identify four attachment styles from behavior",
+   "Students will be able to describe temperament types and how they relate to attachment",
+   "Students will be able to explain inter-rater reliability in observational research"
+  ],
+  "ap_focus": "AP-core connection: Harlow's contact-comfort finding and Ainsworth's Strange Situation attachment styles (secure, insecure-avoidant, insecure-anxious, disorganized) are among the most frequent Unit 3 AP questions. The Strange Situation is also a great example of structured observation and inter-rater reliability.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 48,
+  "title": "Parenting Styles, Erikson & the Teen Years",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.6 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S048-parenting-styles-erikson-and-the-teen-years.pptx",
+  "week_label": "Week of Jan 18, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to identify authoritarian, authoritative, permissive, and uninvolved parenting from scenarios",
+   "Students will be able to explain why parenting-style research is correlational",
+   "Students will be able to match Erikson's psychosocial stages to life examples",
+   "Students will be able to describe Marcia's identity statuses, imaginary audience, and personal fable"
+  ],
+  "ap_focus": "AP-core connection: AP scenarios ask students to name a parenting style (authoritarian, authoritative, permissive) and an Erikson stage from a short description. Marcia's identity statuses and the imaginary audience/personal fable are common teen-development questions.",
+  "lecture_min": 23
+ },
+ {
+  "track": "Regular",
+  "session": 49,
+  "title": "Classical Conditioning I: Condition the Class",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.7 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S049-classical-conditioning-i-condition-the-class.pptx",
+  "week_label": "Week of Jan 25, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to describe Pavlov's discovery of classical conditioning",
+   "Students will be able to identify the NS, US, UR, CS, and CR in any scenario",
+   "Students will be able to explain acquisition and why timing (NS before US) matters",
+   "Students will be able to diagram a conditioning example from their own life"
+  ],
+  "ap_focus": "AP-core connection: Classical conditioning is one of the most-tested topics on the whole AP exam. Students must label the NS, US, UR, CS, and CR in brand-new scenarios. The trick: the UR and CR are usually the SAME behavior - what changes is what triggers it.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 50,
+  "title": "Classical Conditioning II: Little Albert & Beyond",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.7 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S050-classical-conditioning-ii-little-albert-and-beyond.pptx",
+  "week_label": "Week of Jan 25, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to explain extinction, spontaneous recovery, generalization, and discrimination",
+   "Students will be able to explain taste aversion and biological preparedness",
+   "Students will be able to describe the Little Albert study and evaluate it using modern ethical guidelines",
+   "Students will be able to describe counterconditioning and higher-order conditioning"
+  ],
+  "ap_focus": "AP-core connection: The AP exam regularly tests extinction vs. spontaneous recovery, generalization vs. discrimination, taste aversion (one trial, long delay - biological preparedness), and research ethics through the Little Albert study.",
+  "lecture_min": 23
+ },
+ {
+  "track": "Regular",
+  "session": 51,
+  "title": "Operant Conditioning I: Reinforce or Punish?",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.8 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S051-operant-conditioning-i-reinforce-or-punish.pptx",
+  "week_label": "Week of Feb 1, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to explain Thorndike's law of effect and Skinner's operant chamber",
+   "Students will be able to classify consequences as positive/negative reinforcement or positive/negative punishment",
+   "Students will be able to distinguish primary and secondary (conditioned) reinforcers",
+   "Students will be able to explain shaping through successive approximations"
+  ],
+  "ap_focus": "AP-core connection: Positive vs. negative reinforcement vs. punishment is the #1 confusion in AP Psychology and appears every year. Remember: reinforcement always INCREASES a behavior; punishment always DECREASES it; positive = ADD, negative = REMOVE. Shaping is also a frequent scenario question.",
+  "lecture_min": 20
+ },
+ {
+  "track": "Regular",
+  "session": 52,
+  "title": "Operant Conditioning II: Schedules of Reinforcement",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.8 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S052-operant-conditioning-ii-schedules-of-reinforcement.pptx",
+  "week_label": "Week of Feb 1, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to distinguish continuous and partial reinforcement",
+   "Students will be able to identify FR, VR, FI, and VI schedules in scenarios",
+   "Students will be able to interpret cumulative-response graphs for each schedule",
+   "Students will be able to explain learned helplessness, instinctive drift, and superstitious behavior"
+  ],
+  "ap_focus": "AP-core connection: AP questions ask students to identify FR, VR, FI, and VI schedules from scenarios and to read cumulative-response graphs. Key facts: partial reinforcement resists extinction; variable-ratio produces the highest, steadiest responding (slot machines); fixed-interval produces a 'scallop.'",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 53,
+  "title": "Observational Learning: The Bobo Doll & Beyond",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topic 3.9",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S053-observational-learning-the-bobo-doll-and-beyond.pptx",
+  "week_label": "Week of Feb 1, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to explain observational learning, modeling, and vicarious reinforcement/punishment",
+   "Students will be able to identify the IV, DV, and key results of Bandura's Bobo doll study and evaluate its ethics",
+   "Students will be able to describe latent learning and cognitive maps (Tolman) and insight learning (Kohler)",
+   "Students will be able to apply prosocial and antisocial modeling to media and real life"
+  ],
+  "ap_focus": "AP-core connection: Bandura's Bobo doll study is a favorite AP study: know its IV, DV, and what it showed about modeling and vicarious reinforcement. Also expect latent learning and cognitive maps (Tolman) and insight learning (Kohler) as 'which kind of learning is this?' questions.",
+  "lecture_min": 23
+ },
+ {
+  "track": "Regular",
+  "session": 54,
+  "title": "'Train a Behavior' Project Work Session",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topics 3.7-3.9 (application project)",
+  "type": "project",
+  "file": "Regular/slides/REG-S054-train-a-behavior-project-work-session.pptx",
+  "week_label": "Week of Feb 8, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to apply reinforcement, shaping, and schedules of reinforcement to a real behavior",
+   "Students will be able to graph baseline vs. treatment data and describe the result with a mean",
+   "Students will be able to identify confounds and limits in a single-person (case study) design",
+   "Students will be able to give and use peer feedback to improve a final project"
+  ],
+  "ap_focus": "AP-core connection: Applying operant conditioning to a real behavior - with an operational definition, baseline vs. treatment data, and a graph - practices exactly what the AP exam rewards: concept application, research design, and data interpretation.",
+  "lecture_min": 15
+ },
+ {
+  "track": "Regular",
+  "session": 55,
+  "title": "Unit 3 Review Game: Development & Learning Showdown",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topics 3.1-3.9 (review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S055-unit-3-review-game-development-and-learning-showdo.pptx",
+  "week_label": "Week of Feb 8, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to apply Unit 3 vocabulary to new scenarios quickly and accurately",
+   "Students will be able to tell apart confused pairs (negative reinforcement vs. punishment, etc.)",
+   "Students will be able to answer research-methods questions about Unit 3 studies",
+   "Students will be able to identify their own weak spots and make a study plan for the test"
+  ],
+  "ap_focus": "AP-core connection: The most-tested Unit 3 ideas: Piaget's stages and assimilation/accommodation, attachment styles, parenting styles, Erikson, the five classical conditioning terms, reinforcement vs. punishment, schedules of reinforcement, and the Bobo doll study. Practice them as scenarios, the way the AP exam asks.",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 56,
+  "title": "Unit 3 Test: Development and Learning",
+  "unit": "Unit 3: Development and Learning",
+  "amsco": "AMSCO Topics 3.1-3.9 (assessment)",
+  "type": "assessment",
+  "file": "Regular/slides/REG-S056-unit-3-test-development-and-learning.pptx",
+  "week_label": "Week of Feb 15, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to apply Unit 3 development and learning concepts to new scenarios",
+   "Students will be able to interpret a study's data and write a CER using a learning concept",
+   "Students will be able to reflect on their test preparation and set a goal for Unit 4"
+  ],
+  "ap_focus": "AP-core connection: The test mirrors the AP exam: scenario-based multiple choice where students apply Unit 3 concepts, plus a CER using study data - the same skills as the AP Evidence-Based Question.",
+  "lecture_min": 4
+ },
+ {
+  "track": "Regular",
+  "session": 57,
+  "title": "Why Did They Do That? Attribution and the FAE",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.1 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S057-why-did-they-do-that-attribution-and-the-fae.pptx",
+  "week_label": "Week of Feb 15, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to tell a dispositional (person) attribution from a situational attribution",
+   "Students will be able to identify the fundamental attribution error in a scenario",
+   "Students will be able to explain actor-observer bias and self-serving bias with examples",
+   "Students will be able to rewrite a biased explanation into a fair, situation-aware one"
+  ],
+  "ap_focus": "AP-core connection: The AP exam loves short scenarios that ask 'which attribution error is this?' Telling dispositional from situational attributions, and spotting the fundamental attribution error, actor-observer bias, and self-serving bias, are some of the most-tested ideas in Unit 4.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 58,
+  "title": "Locus of Control and How We See Ourselves",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.1 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S058-locus-of-control-and-how-we-see-ourselves.pptx",
+  "week_label": "Week of Feb 15, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to classify statements as internal or external locus of control",
+   "Students will be able to explain optimistic vs. pessimistic explanatory style",
+   "Students will be able to identify the self-fulfilling prophecy and mere-exposure effect in scenarios",
+   "Students will be able to compare upward and downward social comparison and relative deprivation"
+  ],
+  "ap_focus": "AP-core connection: Internal vs. external locus of control, optimistic vs. pessimistic explanatory style, the self-fulfilling prophecy, mere-exposure effect, and upward/downward social comparison are all named in the AP course and show up as 'which concept is this?' scenarios.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 59,
+  "title": "Stereotypes, Prejudice, and Discrimination",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.2 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S059-stereotypes-prejudice-and-discrimination.pptx",
+  "week_label": "Week of Feb 22, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to distinguish stereotypes (thoughts), prejudice (feelings), and discrimination (actions)",
+   "Students will be able to explain in-group bias, out-group homogeneity, and ethnocentrism",
+   "Students will be able to explain how the just-world phenomenon and confirmation bias keep prejudice going",
+   "Students will be able to identify the IV and DV in the Robbers Cave and minimal-group studies"
+  ],
+  "ap_focus": "AP-core connection: The AP exam expects students to separate stereotype (belief), prejudice (attitude/feeling), and discrimination (behavior), and to apply in-group bias, out-group homogeneity, the just-world phenomenon, and confirmation bias to new scenarios.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 60,
+  "title": "Cognitive Dissonance and the Psychology of Persuasion",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.2 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S060-cognitive-dissonance-and-the-psychology-of-persuas.pptx",
+  "week_label": "Week of Feb 22, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to explain cognitive dissonance and the $1 vs. $20 study",
+   "Students will be able to classify persuasion as central route or peripheral route",
+   "Students will be able to tell foot-in-the-door from door-in-the-face in scenarios",
+   "Students will be able to analyze a real ad and begin the Persuasion in Advertising project"
+  ],
+  "ap_focus": "AP-core connection: Cognitive dissonance, the elaboration likelihood model (central vs. peripheral route), foot-in-the-door, door-in-the-face, and the halo effect are high-yield AP terms, usually tested with an everyday scenario such as a sales pitch or an ad.",
+  "lecture_min": 25
+ },
+ {
+  "track": "Regular",
+  "session": 61,
+  "title": "Persuasion in Advertising Project: Build Your Ad",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.2 (application project)",
+  "type": "project",
+  "file": "Regular/slides/REG-S061-persuasion-in-advertising-project-build-your-ad.pptx",
+  "week_label": "Week of Mar 1, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to apply central and peripheral routes of persuasion to an original ad",
+   "Students will be able to use classical conditioning terms (US, UR, NS, CS, CR) to explain an ad",
+   "Students will be able to write a Psych Breakdown that labels each technique accurately",
+   "Students will be able to give and use specific peer feedback"
+  ],
+  "ap_focus": "AP-core connection: Applying the elaboration likelihood model, compliance techniques, mere exposure, the halo effect, and classical conditioning to a real product is exactly the 'concept application' skill that makes up most of the AP exam.",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 62,
+  "title": "Conformity and Obedience: Asch and Milgram",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.3 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S062-conformity-and-obedience-asch-and-milgram.pptx",
+  "week_label": "Week of Mar 1, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to describe Asch's method and results and the factors that affect conformity",
+   "Students will be able to tell normative social influence from informational social influence",
+   "Students will be able to describe Milgram's method, results, and factors that change obedience",
+   "Students will be able to evaluate Milgram's study using APA ethical guidelines"
+  ],
+  "ap_focus": "AP-core connection: Asch's conformity study and Milgram's obedience study are two of the most-tested studies in AP Psychology. Students must know the methods, results, what increases or decreases conformity and obedience, and the ethical problems (deception, harm, right to withdraw) that AP free-response questions ask about.",
+  "lecture_min": 30
+ },
+ {
+  "track": "Regular",
+  "session": 63,
+  "title": "Groups: Bystanders, Groupthink, and Social Loafing",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.3 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S063-groups-bystanders-groupthink-and-social-loafing.pptx",
+  "week_label": "Week of Mar 1, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to explain the bystander effect and diffusion of responsibility using Darley and Latane",
+   "Students will be able to identify groupthink and group polarization and suggest ways to prevent groupthink",
+   "Students will be able to distinguish social facilitation, social loafing, and deindividuation",
+   "Students will be able to apply the five steps of helping to a video scenario"
+  ],
+  "ap_focus": "AP-core connection: The bystander effect and diffusion of responsibility, groupthink, group polarization, social facilitation, social loafing, and deindividuation are frequent AP multiple-choice targets - usually a short scenario where you must pick the right group concept.",
+  "lecture_min": 25
+ },
+ {
+  "track": "Regular",
+  "session": 64,
+  "title": "Freud: The Unconscious, Id, Ego, and Superego",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.4 (part 1)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S064-freud-the-unconscious-id-ego-and-superego.pptx",
+  "week_label": "Week of Mar 8, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to describe Freud's idea of the unconscious mind",
+   "Students will be able to identify the id, ego, and superego in everyday scenarios",
+   "Students will be able to define and match the major defense mechanisms to examples",
+   "Students will be able to explain why projective tests have low reliability and validity"
+  ],
+  "ap_focus": "AP-core connection: The AP exam asks students to identify id, ego, and superego in a scenario, match defense mechanisms to examples, and explain why projective tests like the Rorschach and TAT have reliability and validity problems - a research-methods link the exam likes.",
+  "lecture_min": 25
+ },
+ {
+  "track": "Regular",
+  "session": 65,
+  "title": "Defense-Mechanism Skits + Humanistic Theory",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.4 (part 2)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S065-defense-mechanism-skits-humanistic-theory.pptx",
+  "week_label": "Week of Mar 8, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to identify defense mechanisms in performed skits",
+   "Students will be able to explain Rogers's unconditional positive regard, genuineness, and empathy",
+   "Students will be able to describe Maslow's hierarchy of needs and self-actualization",
+   "Students will be able to compare psychodynamic and humanistic views of human nature"
+  ],
+  "ap_focus": "AP-core connection: Defense-mechanism scenarios are a classic AP multiple-choice item. Humanistic ideas - Rogers's unconditional positive regard and self-concept, and Maslow's self-actualization - are also named in the course and are often contrasted with Freud.",
+  "lecture_min": 20
+ },
+ {
+  "track": "Regular",
+  "session": 66,
+  "title": "The Big Five, Self-Efficacy, and Testing Personality",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.5",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S066-the-big-five-self-efficacy-and-testing-personality.pptx",
+  "week_label": "Week of Mar 22, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to describe each Big Five trait (OCEAN) and give examples of high and low scores",
+   "Students will be able to explain self-efficacy and reciprocal determinism with scenarios",
+   "Students will be able to compare a validated personality inventory to an internet quiz using reliability and validity",
+   "Students will be able to explain why self-report personality tests can be biased"
+  ],
+  "ap_focus": "AP-core connection: The Big Five (OCEAN) traits, Bandura's self-efficacy and reciprocal determinism, and the reliability and validity of personality inventories are AP-tested. Comparing a validated inventory to an internet quiz practices the research-methods thinking (reliability, validity, self-report bias) that shows up across the exam.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 67,
+  "title": "Welcome Back: What Motivates Us?",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.6 (plus Unit 4 re-entry review)",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S067-welcome-back-what-motivates-us.pptx",
+  "week_label": "Week of Mar 22, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to recall key Unit 4 concepts after spring break",
+   "Students will be able to compare instinct, drive-reduction, arousal, and incentive theories",
+   "Students will be able to read and draw the Yerkes-Dodson curve for easy and hard tasks",
+   "Students will be able to tell intrinsic from extrinsic motivation and explain hunger signals"
+  ],
+  "ap_focus": "AP-core connection: The AP exam tests drive-reduction theory and homeostasis, arousal theory and the Yerkes-Dodson law (often as a graph), incentive theory, intrinsic vs. extrinsic motivation, self-determination theory, and hunger signals (hypothalamus, ghrelin, leptin).",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 68,
+  "title": "Emotion: Theories, Faces, and Feedback",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topic 4.7",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S068-emotion-theories-faces-and-feedback.pptx",
+  "week_label": "Week of Mar 22, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to compare the James-Lange, Cannon-Bard, Schachter-Singer, and Lazarus theories using one scenario",
+   "Students will be able to explain the facial-feedback hypothesis and test it in a class experiment",
+   "Students will be able to describe Ekman's universal facial expressions and cultural display rules",
+   "Students will be able to identify the IV, DV, and a confound in the pen-in-teeth experiment"
+  ],
+  "ap_focus": "AP-core connection: The AP exam often gives one scenario (like seeing a bear) and asks which emotion theory explains it - James-Lange, Cannon-Bard, Schachter-Singer two-factor, or Lazarus's cognitive appraisal. Facial feedback, Ekman's universal expressions, and display rules are also tested.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 69,
+  "title": "Persuasion in Advertising: Presentations",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topics 4.2-4.3 (project presentations)",
+  "type": "project",
+  "file": "Regular/slides/REG-S069-persuasion-in-advertising-presentations.pptx",
+  "week_label": "Week of Mar 29, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to present an original ad and explain each persuasion technique it uses",
+   "Students will be able to identify persuasion and social-influence techniques in classmates' ads",
+   "Students will be able to evaluate the ethics of persuasion techniques",
+   "Students will be able to give specific feedback using Unit 4 vocabulary"
+  ],
+  "ap_focus": "AP-core connection: Explaining how each ad technique works - central vs. peripheral route, foot-in-the-door, door-in-the-face, halo effect, mere exposure, classical conditioning, and conformity cues - is concept application, the skill behind about two-thirds of AP multiple-choice questions.",
+  "lecture_min": 5
+ },
+ {
+  "track": "Regular",
+  "session": 70,
+  "title": "Unit 4 Review Game: Social Psych Showdown",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topics 4.1-4.7 (review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S070-unit-4-review-game-social-psych-showdown.pptx",
+  "week_label": "Week of Mar 29, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to apply Unit 4 concepts to new scenarios under time pressure",
+   "Students will be able to tell apart commonly confused pairs (FAE vs. self-serving, projection vs. displacement, etc.)",
+   "Students will be able to identify the IV, DV, and ethical issues in Unit 4 studies",
+   "Students will be able to write a short CER using Unit 4 evidence"
+  ],
+  "ap_focus": "AP-core connection: Today's game targets the Unit 4 items the AP exam tests most: attribution errors, persuasion and dissonance, Asch/Milgram/bystander research and ethics, defense mechanisms, the Big Five, Yerkes-Dodson, and emotion theories - all as scenarios.",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 71,
+  "title": "Unit 4 Test: Social Psychology and Personality",
+  "unit": "Unit 4: Social Psychology and Personality",
+  "amsco": "AMSCO Topics 4.1-4.7 (assessment)",
+  "type": "assessment",
+  "file": "Regular/slides/REG-S071-unit-4-test-social-psychology-and-personality.pptx",
+  "week_label": "Week of Apr 5, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to apply Unit 4 concepts to new scenarios on multiple-choice questions",
+   "Students will be able to explain concepts in short-answer form using a scenario",
+   "Students will be able to identify variables and ethical issues in a social psychology study"
+  ],
+  "ap_focus": "AP-core connection: The test mirrors AP style - scenario-based multiple choice on attribution, persuasion, social influence, personality, motivation, and emotion, plus short answers that ask students to apply concepts and evaluate a study's variables and ethics.",
+  "lecture_min": 5
+ },
+ {
+  "track": "Regular",
+  "session": 72,
+  "title": "Stress: What It Is and What It Does to Your Body",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.1",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S072-stress-what-it-is-and-what-it-does-to-your-body.pptx",
+  "week_label": "Week of Apr 5, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to define stress, stressors, eustress, and distress with examples",
+   "Students will be able to sort stressors into catastrophes, major life changes, and daily hassles",
+   "Students will be able to identify the alarm, resistance, and exhaustion stages of the GAS in a scenario",
+   "Students will be able to explain how chronic stress affects the immune system and health"
+  ],
+  "ap_focus": "AP-core connection: The AP exam asks students to apply the general adaptation syndrome (alarm, resistance, exhaustion), tell eustress from distress, and explain how long-term stress weakens the immune system. Expect 'which stage is this person in?' scenarios.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 73,
+  "title": "Coping: Building a Stress-Management Toolkit",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.1",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S073-coping-building-a-stress-management-toolkit.pptx",
+  "week_label": "Week of Apr 5, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to distinguish problem-focused from emotion-focused coping in scenarios",
+   "Students will be able to explain why perceived control and social support reduce stress",
+   "Students will be able to practice at least two evidence-based relaxation skills",
+   "Students will be able to build a personal stress-management toolkit for a real teen stressor"
+  ],
+  "ap_focus": "AP-core connection: Problem-focused vs. emotion-focused coping is a favorite AP scenario item ('which type of coping is this?'). Also high-yield: perceived control, social support, and why exercise and sleep reduce stress.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 74,
+  "title": "Positive Psychology: Gratitude and Character Strengths",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.2",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S074-positive-psychology-gratitude-and-character-streng.pptx",
+  "week_label": "Week of Apr 12, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to explain the goals of positive psychology and define subjective well-being",
+   "Students will be able to describe gratitude research and identify its IV, DV, and control group",
+   "Students will be able to identify their own top character strengths and the six virtues",
+   "Students will be able to distinguish resilience from posttraumatic growth"
+  ],
+  "ap_focus": "AP-core connection: AP questions on 5.2 ask students to identify positive psychology concepts (subjective well-being, gratitude, character strengths, resilience, posttraumatic growth) and to evaluate gratitude studies as experiments: IV, DV, random assignment, and control groups.",
+  "lecture_min": 20
+ },
+ {
+  "track": "Regular",
+  "session": 75,
+  "title": "What Is a Psychological Disorder? DSM, Stigma & Myths",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.3",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S075-what-is-a-psychological-disorder-dsm-stigma-and-my.pptx",
+  "week_label": "Week of Apr 12, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to apply the 3 Ds (deviant, distressful, dysfunctional) to decide whether behavior may be a disorder",
+   "Students will be able to explain what the DSM-5-TR is and what it is not",
+   "Students will be able to explain a disorder with the biopsychosocial approach and the diathesis-stress model",
+   "Students will be able to separate myths from facts about mental illness and explain the harm of stigma"
+  ],
+  "ap_focus": "AP-core connection: High-yield: the criteria for a disorder (deviant, distressful, dysfunctional), the DSM-5-TR's role in diagnosis, the biopsychosocial approach, and the diathesis-stress model. AP items often give a case and ask which perspective or model explains it.",
+  "lecture_min": 27
+ },
+ {
+  "track": "Regular",
+  "session": 76,
+  "title": "Anxiety, Obsessive-Compulsive & Trauma Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.4",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S076-anxiety-obsessive-compulsive-and-trauma-disorders.pptx",
+  "week_label": "Week of Apr 19, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to distinguish generalized anxiety, panic disorder, specific phobia, agoraphobia, and social anxiety",
+   "Students will be able to explain the difference between obsessions and compulsions in OCD",
+   "Students will be able to describe the four symptom groups of PTSD",
+   "Students will be able to explain how classical and operant conditioning can create and maintain a phobia"
+  ],
+  "ap_focus": "AP-core connection: Disorder identification from a vignette is the highest-volume MCQ area in Unit 5. Students must tell generalized anxiety, panic, specific phobia, agoraphobia, and social anxiety apart, know OCD (obsessions vs. compulsions), and know PTSD symptoms. Conditioning explanations of phobias (Unit 3 link) are also tested.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 77,
+  "title": "Depressive and Bipolar Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.4",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S077-depressive-and-bipolar-disorders.pptx",
+  "week_label": "Week of Apr 19, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to identify symptoms of major depressive disorder and persistent depressive disorder",
+   "Students will be able to describe manic episodes and explain how bipolar disorder differs from depression",
+   "Students will be able to explain depression using biological and cognitive explanations",
+   "Students will be able to name warning signs of suicide and how to get help (988, trusted adult)"
+  ],
+  "ap_focus": "AP-core connection: AP items ask students to tell major depressive disorder from persistent depressive disorder and bipolar disorder (mania), and to explain depression with biological (serotonin, norepinephrine) and cognitive explanations (learned helplessness, negative explanatory style, rumination).",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 78,
+  "title": "Schizophrenia Spectrum and Dissociative Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.4",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S078-schizophrenia-spectrum-and-dissociative-disorders.pptx",
+  "week_label": "Week of Apr 19, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to distinguish positive symptoms (hallucinations, delusions, disorganized speech) from negative symptoms",
+   "Students will be able to explain the dopamine hypothesis and other biological factors in schizophrenia",
+   "Students will be able to interpret twin concordance data using the diathesis-stress model",
+   "Students will be able to describe dissociative amnesia and dissociative identity disorder and why DID is debated"
+  ],
+  "ap_focus": "AP-core connection: AP-favorite: positive vs. negative symptoms of schizophrenia, the dopamine hypothesis, and diathesis-stress (twin concordance data). Students must also know schizophrenia is NOT 'split personality' - that confusion with dissociative identity disorder is a classic MCQ trap.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 79,
+  "title": "Neurodevelopmental, Eating & Personality Disorders",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.4",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S079-neurodevelopmental-eating-and-personality-disorder.pptx",
+  "week_label": "Week of Apr 26, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to describe the main features of ADHD and autism spectrum disorder",
+   "Students will be able to distinguish anorexia nervosa, bulimia nervosa, and binge-eating disorder",
+   "Students will be able to describe personality disorder clusters and identify antisocial and borderline personality disorder",
+   "Students will be able to identify any Topic 5.4 disorder category from a fictional vignette"
+  ],
+  "ap_focus": "AP-core connection: The AP exam expects students to recognize ADHD and autism spectrum disorder as neurodevelopmental, distinguish anorexia, bulimia, and binge-eating disorder, and know personality disorder clusters plus antisocial and borderline personality disorders. Today ends with a jigsaw review of all 5.4 categories.",
+  "lecture_min": 22
+ },
+ {
+  "track": "Regular",
+  "session": 80,
+  "title": "Therapy Approaches: Matching Therapy to Client",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.5",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S080-therapy-approaches-matching-therapy-to-client.pptx",
+  "week_label": "Week of Apr 26, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to identify the goal and key techniques of psychodynamic and humanistic therapy",
+   "Students will be able to explain exposure therapy, systematic desensitization, aversive conditioning, and token economies",
+   "Students will be able to match a therapy approach to a fictional client and justify the choice",
+   "Students will be able to describe group and family therapy and the importance of the therapeutic alliance"
+  ],
+  "ap_focus": "AP-core connection: 'Which therapist is this?' items are very common: students must match techniques to psychodynamic (free association, transference), humanistic (unconditional positive regard, active listening), behavioral (exposure, systematic desensitization, aversive conditioning, token economy), and cognitive (Beck, Ellis) approaches.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 81,
+  "title": "CBT Skills and Biomedical Treatments",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topic 5.5",
+  "type": "lesson",
+  "file": "Regular/slides/REG-S081-cbt-skills-and-biomedical-treatments.pptx",
+  "week_label": "Week of May 3, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to identify cognitive distortions and practice a CBT thought record",
+   "Students will be able to distinguish Beck's cognitive therapy, Ellis's REBT, CBT, and DBT",
+   "Students will be able to match medications and brain-stimulation treatments to the disorders they treat",
+   "Students will be able to explain why drug trials use placebo groups, double-blind procedures, and meta-analysis"
+  ],
+  "ap_focus": "AP-core connection: High-yield: Beck's cognitive therapy and Ellis's REBT, CBT, and DBT; matching medications to disorders (SSRIs/antidepressants, antipsychotics and tardive dyskinesia, lithium, anti-anxiety drugs); ECT and TMS. Research methods tie-in: placebo-controlled, double-blind drug trials and meta-analysis.",
+  "lecture_min": 24
+ },
+ {
+  "track": "Regular",
+  "session": 82,
+  "title": "Mental Health Awareness PSA Project",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topics 5.1-5.5 (application)",
+  "type": "project",
+  "file": "Regular/slides/REG-S082-mental-health-awareness-psa-project.pptx",
+  "week_label": "Week of May 3, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to apply at least two Unit 5 concepts accurately in a public-service message",
+   "Students will be able to evaluate sources for credibility and cite them",
+   "Students will be able to design a message that reduces stigma and points to real help (counselor, 988)",
+   "Students will be able to give and use specific peer feedback"
+  ],
+  "ap_focus": "AP-core connection: Creating a PSA forces students to apply Unit 5 concepts accurately (stress, coping, disorder symptoms, stigma, treatment) and to judge source credibility - the same evidence-and-reasoning skills used on AP free-response questions.",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 83,
+  "title": "Unit 5 Review Game: Diagnose, Treat & Cope",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topics 5.1-5.5 (review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S083-unit-5-review-game-diagnose-treat-and-cope.pptx",
+  "week_label": "Week of May 3, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to identify disorders and categories from fictional vignettes",
+   "Students will be able to match therapy approaches and medications to disorders",
+   "Students will be able to apply stress, coping, and positive psychology terms to scenarios",
+   "Students will be able to answer research-methods questions about Unit 5 studies"
+  ],
+  "ap_focus": "AP-core connection: Review targets the most-tested Unit 5 skills: identifying disorders from vignettes, matching therapy and medication to a problem, GAS stages, coping types, and research-methods questions about treatment studies (placebo, double-blind, correlation).",
+  "lecture_min": 10
+ },
+ {
+  "track": "Regular",
+  "session": 84,
+  "title": "Unit 5 Test: Mental and Physical Health",
+  "unit": "Unit 5: Mental and Physical Health",
+  "amsco": "AMSCO Topics 5.1-5.5 (assessment)",
+  "type": "assessment",
+  "file": "Regular/slides/REG-S084-unit-5-test-mental-and-physical-health.pptx",
+  "week_label": "Week of May 10, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to demonstrate understanding of stress, coping, and positive psychology",
+   "Students will be able to identify disorders and treatments from fictional scenarios",
+   "Students will be able to write a CER that uses data from a treatment or stress study"
+  ],
+  "ap_focus": "AP-core connection: The test mirrors the AP format at a Regular level: scenario-based MCQs (disorder identification, therapy matching, stress and coping) plus a short CER that uses a study with a statistic.",
+  "lecture_min": 5
+ },
+ {
+  "track": "Regular",
+  "session": 85,
+  "title": "Final Review 1: Methods, Biology & Cognition Stations",
+  "unit": "Final Review & Final Exam",
+  "amsco": "AMSCO Topics 0.1-2.8 (cumulative review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S085-final-review-1-methods-biology-and-cognition-stati.pptx",
+  "week_label": "Week of May 10, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to identify IV, DV, operational definitions, confounds, and sampling problems in a study",
+   "Students will be able to interpret correlations and descriptive statistics (mean, median, standard deviation)",
+   "Students will be able to apply Unit 1 biology concepts (neurons, brain, sleep, sensation) to scenarios",
+   "Students will be able to apply Unit 2 cognition concepts (perception, thinking, memory, intelligence) to scenarios"
+  ],
+  "ap_focus": "AP-core connection: Research methods and statistics appear in every unit and make up about a quarter of AP MCQs. Stations also hit the highest-yield Units 1-2 concepts: neurotransmitters, brain regions, sleep stages, sensation thresholds, perception, heuristics, memory processes, and intelligence testing (reliability, validity).",
+  "lecture_min": 18
+ },
+ {
+  "track": "Regular",
+  "session": 86,
+  "title": "Final Review 2: Development to Treatment Game",
+  "unit": "Final Review & Final Exam",
+  "amsco": "AMSCO Topics 3.1-5.5 (cumulative review)",
+  "type": "review",
+  "file": "Regular/slides/REG-S086-final-review-2-development-to-treatment-game.pptx",
+  "week_label": "Week of May 17, 2027",
+  "slot": "1 of 3",
+  "objectives": [
+   "Students will be able to apply Unit 3 development and learning concepts to scenarios",
+   "Students will be able to apply Unit 4 social psychology, personality, motivation, and emotion concepts",
+   "Students will be able to identify disorders and match treatments (Unit 5)",
+   "Students will be able to connect a concept to a research-methods question (IV/DV, ethics, correlation)"
+  ],
+  "ap_focus": "AP-core connection: High-yield AP concepts from Units 3-5: Piaget's stages and attachment, classical vs. operant conditioning, attribution errors and conformity/obedience, personality theories, motivation and emotion theories, plus disorder identification and therapy matching from Unit 5.",
+  "lecture_min": 17
+ },
+ {
+  "track": "Regular",
+  "session": 87,
+  "title": "Cumulative Final Exam",
+  "unit": "Final Review & Final Exam",
+  "amsco": "AMSCO Topics 0.1-5.5 (cumulative assessment)",
+  "type": "assessment",
+  "file": "Regular/slides/REG-S087-cumulative-final-exam.pptx",
+  "week_label": "Week of May 17, 2027",
+  "slot": "2 of 3",
+  "objectives": [
+   "Students will be able to demonstrate understanding of research methods and statistics across all units",
+   "Students will be able to apply concepts from Units 1-5 to new scenarios",
+   "Students will be able to write a CER using evidence from a study"
+  ],
+  "ap_focus": "AP-core connection: The final mirrors the AP exam structure at a Regular level: scenario-based MCQs weighted toward concept application with a steady share of research-methods and data items, plus a CER free response using a short study summary.",
+  "lecture_min": 5
+ },
+ {
+  "track": "Regular",
+  "session": 88,
+  "title": "PSA Showcase and Final Reflection",
+  "unit": "Final Review & Final Exam",
+  "amsco": "AMSCO Topics 5.1-5.5 (application); course synthesis 0.1-5.5",
+  "type": "project",
+  "file": "Regular/slides/REG-S088-psa-showcase-and-final-reflection.pptx",
+  "week_label": "Week of May 17, 2027",
+  "slot": "3 of 3",
+  "objectives": [
+   "Students will be able to present a PSA that accurately applies Unit 5 concepts",
+   "Students will be able to evaluate peers' PSAs for accuracy, sources, and safe messaging",
+   "Students will be able to connect at least three big ideas across the course",
+   "Students will be able to identify how psychology applies to their goals (including next steps like AP Psychology)"
+  ],
+  "ap_focus": "AP-core connection: Presenting and critiquing PSAs reinforces accurate use of Unit 5 concepts and source evaluation. The reflection connects the year's big ideas (research methods, nature-nurture, biopsychosocial thinking) - the cross-unit reasoning AP Psychology rewards.",
+  "lecture_min": 13
+ },
+ {
+  "track": "Regular",
+  "session": 89,
+  "title": "Psych Family Feud + Lightning Game Show",
+  "unit": "Fun Week",
+  "amsco": "Game content drawn from AMSCO Units 0-5 (no reading)",
+  "type": "fun",
+  "file": "Regular/slides/REG-S089-psych-family-feud-lightning-game-show.pptx",
+  "week_label": "Week of May 24, 2027",
+  "slot": "1 of 2",
+  "objectives": [
+   "Students will be able to recall key terms from all five units in a team game",
+   "Students will be able to explain why an answer is correct using a psychology concept",
+   "Students will be able to work as a team and take turns fairly"
+  ],
+  "ap_focus": "AP-core connection: the boards revisit the big ideas the AP exam tests most - parts of the neuron, brain lobes, sleep, the Big Five, study strategies that work, and defense mechanisms - so students leave the year with the core vocabulary locked in.",
+  "lecture_min": 6
+ },
+ {
+  "track": "Regular",
+  "session": 90,
+  "title": "Mind Tricks Demo Carnival + Class Awards",
+  "unit": "Fun Week",
+  "amsco": "Concepts from AMSCO Topics 1.6 (sensation), 2.1 (perception), 2.3-2.7 (memory)",
+  "type": "fun",
+  "file": "Regular/slides/REG-S090-mind-tricks-demo-carnival-class-awards.pptx",
+  "week_label": "Week of May 24, 2027",
+  "slot": "2 of 2",
+  "objectives": [
+   "Students will be able to experience and explain six classic 'mind tricks' using psychology terms",
+   "Students will be able to explain that perception is the brain's interpretation, not a perfect copy of reality",
+   "Students will be able to celebrate classmates' strengths with psychology-themed awards"
+  ],
+  "ap_focus": "AP-core connection: every carnival booth shows a sensation, perception, or memory idea that is common on the AP exam - blind spot, afterimages and opponent-process theory, the Stroop effect, ambiguous figures and top-down processing, and false memories.",
+  "lecture_min": 8
+ }
+]
