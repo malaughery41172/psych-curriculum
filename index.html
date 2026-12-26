@@ -35,13 +35,18 @@ a.dl{display:inline-block;padding:5px 10px;border-radius:6px;background:#d97706;
 @media (max-width:700px){th:nth-child(4),td:nth-child(4){display:none} .obj{display:none} td,th{font-size:13px;padding:6px 5px} .wrap{padding:10px}}
 @media print{.tabs,header p{display:none} .pane{display:block!important}}
 </style></head><body>
-<header><h1>Psychology Curriculum 2026–27</h1><p>AMSCO® Advanced Placement Psychology, 3rd Edition · 90-minute sessions · alternating 3-session / 2-session weeks · Aug 23, 2026 – May 27, 2027</p></header>
+<header><h1>Psychology Curriculum 2026–27</h1><div style='font-size:11px;color:#94a3b8;margin-top:2px'>Version 2026-12-26 14:46 · updates automatically</div><p>AMSCO® Advanced Placement Psychology, 3rd Edition · 90-minute sessions · alternating 3-session / 2-session weeks · Aug 23, 2026 – May 27, 2027</p></header>
 <div class='wrap'>
 <div class='card'>
 <b>Curriculum documents:</b>
 <div class='docs'><a href='docs/AP_Psychology_Curriculum.pdf'>AP Curriculum (PDF)</a><a href='docs/AP_Psychology_Curriculum.docx'>AP Curriculum (Word)</a>
-<a href='docs/Regular_Psychology_Curriculum.pdf'>Regular Curriculum (PDF)</a><a href='docs/Regular_Psychology_Curriculum.docx'>Regular Curriculum (Word)</a></div>
-<p style='margin:8px 0 0;font-size:13px;color:#4b5563'><b>On a phone:</b> tap <b>PowerPoint</b> to open a deck in the PowerPoint app. To install this page, use Share → Add to Home Screen on iPhone (Safari), or ⋮ → Install app on Android (Chrome).<br>AP: all content is finished by Session 80 (week of Apr 26). Sessions 81–85 are a 2-week AP review, the exam is Fri May 14, 2027, and Sessions 86–90 after the exam are fun sessions. Regular: final exam the week of May 17, and Sessions 89–90 are Fun Week.<br><b>Format:</b> no session has more than 30 minutes of lecture. The rest is student self-work and discussion, and each deck's agenda slide shows the split.
+<a href='downloads/AP_Psychology_Slides_All_90.zip'>All 90 AP decks (ZIP)</a><a href='downloads/Regular_Psychology_Slides_All_90.zip'>All 90 Regular decks (ZIP)</a><br><a href='docs/Regular_Psychology_Curriculum.pdf'>Regular Curriculum (PDF)</a><a href='docs/Regular_Psychology_Curriculum.docx'>Regular Curriculum (Word)</a></div>
+<div style='margin:10px 0 4px;padding:10px 12px;background:#fef3c7;border-left:4px solid #d97706;border-radius:6px;font-size:13.5px'>
+<b>Editing the slides:</b> every deck is a normal PowerPoint file, and all the text, tables, colors and speaker notes can be edited. The copies on this website are the master copies. <b>Save your own copy first, and edit that one.</b>
+<br>• <b>Computer (best):</b> download a ZIP above (or one deck), unzip it, open it in PowerPoint and edit. Save it to OneDrive or Google Drive to get it on your phone too.
+<br>• <b>Phone:</b> tap a deck → open in the PowerPoint app → ⋯ menu → <i>Save a Copy</i> to OneDrive. Edit that copy; edits to the downloaded preview are not kept.
+<br>• <b>Google Slides:</b> upload the .pptx to Google Drive → right-click → Open with Google Slides.</div>
+<p style='margin:8px 0 0;font-size:13px;color:#4b5563'><b>On a phone:</b> tap <b>PowerPoint</b> to open a deck (the free PowerPoint app is needed). To install this page, use Share → Add to Home Screen on iPhone (Safari), or ⋮ → Install app on Android (Chrome).<br>AP: all content is finished by Session 80 (week of Apr 26). Sessions 81–85 are a 2-week AP review, the exam is Fri May 14, 2027, and Sessions 86–90 after the exam are fun sessions. Regular: final exam the week of May 17, and Sessions 89–90 are Fun Week.<br><b>Format:</b> no session has more than 30 minutes of lecture. The rest is student self-work and discussion, and each deck's agenda slide shows the split.
 <br><b>Calendar assumptions:</b> the first week has 3 sessions; no classes Thanksgiving week (Nov 23), winter break (Dec 21–Jan 1), or spring break (Mar 15–19). If his district's breaks differ, the session order still works; only the week labels shift.</p>
 </div>
 <div class='tabs'><button class='ap on' onclick="show('ap')">AP Psychology (90 sessions)</button><button class='reg' onclick="show('reg')">Regular Psychology (90 sessions)</button></div>
@@ -260,5 +265,21 @@ a.dl{display:inline-block;padding:5px 10px;border-radius:6px;background:#d97706;
 <script>
 function show(t){document.getElementById('ap').style.display=t=='ap'?'':'none';document.getElementById('reg').style.display=t=='reg'?'':'none';
 document.querySelector('.tabs .ap').classList.toggle('on',t=='ap');document.querySelector('.tabs .reg').classList.toggle('on',t=='reg');}
-if('serviceWorker' in navigator && location.protocol==='https:'){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'});}
+const BUILD='20261226144631';
+if('serviceWorker' in navigator && location.protocol==='https:'){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});}
+// Auto-update: every time the page is opened or brought back to the front, check for a newer version and reload.
+async function checkUpdate(){
+  if(location.protocol!=='https:')return;
+  try{
+    const r=await fetch('version.json?t='+Date.now(),{cache:'no-store'});
+    const v=await r.json();
+    if(v.build && v.build!==BUILD){
+      if(window.caches){const ks=await caches.keys();await Promise.all(ks.map(k=>caches.delete(k)));}
+      location.replace(location.pathname+'?v='+v.build);
+    }
+  }catch(e){}
+}
+checkUpdate();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkUpdate();});
+window.addEventListener('pageshow',e=>{if(e.persisted)checkUpdate();});
 </script></body></html>
